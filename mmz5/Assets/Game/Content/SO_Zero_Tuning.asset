@@ -28,14 +28,15 @@ MonoBehaviour:
   wallDashJumpPushSpeed: 16
   wallJumpPushDelay: 0.016666668
   wallDashJumpPushDelay: 0.016666668
-  wallJumpInputLock: 0.25
-  wallDashJumpInputLock: 0.4
-  wallKickGap: 0.34375
+  wallJumpInputLock: 0.15
+  wallDashJumpInputLock: 0.3
+  wallKickGap: 0.4
   wallKickReach: 0.125
   coyoteTime: 0.08
   inputBuffer: 0.1
   crouchHeight: 1
   climbSpeed: 5.625
+  ladderTopShare: 0.33333334
   lowHealth: 4
   knockbackSpeed: 3.75
   hurtTime: 0.4
@@ -52,4 +53,10 @@ MonoBehaviour:
   shootPoseTime: 0.4
   shotLife: 1
   dashSlashSlideTime: 0.26666668
+  rodKickPoint: 0.2857143
+  rodReach: 2.5
+  recoilPushSpeed: 0
+  recoilLaunchSpeed: 26.25
+  rodRecoilFriction: 40
+  tripleRodBounceSpeed: 16
   doorTravelTime: 0.25

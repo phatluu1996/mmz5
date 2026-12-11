@@ -350,6 +350,7 @@ Small fixes that needed no decision.
 - 2026-12-10: The test room gained a ramp and a moving platform.
 - 2026-12-10: Fixed falling for a moment when walking over the crest of a slope: the motor now snaps down to walkable ground it was just standing on. Ledges are still fallen from.
 - 2026-12-10: Fixed drifting uphill when standing still at the foot of a slope: a walkable slope is no longer treated as a wall.
+- 2026-12-11: The owner retimed getting on a ladder (sprites 11, 66, 64 at 12 fps) and off it (14 fps) by hand; `ContentBuilder` now builds them that way.
 - 2026-12-11: The owner reworked the wall jump animation by hand (sprites 51, 52, 52, 53); `ContentBuilder` now builds it that way, so a rebuild keeps it.
 - 2026-12-11: Ladders, at the owner's request: Zero steps off the top as soon as a third of the body is above it, instead of climbing until the feet reach it. Stepping on from above now starts at that same height (it was 0.4 units below the top), so both ways meet; that half is our choice. The share is `ladderTopShare` in `SO_Zero_Tuning`.
 - 2026-12-11: Fixed the running slash's blade, which sat about 18 pixels in front of the hand, and the wrong sprites in the dash, air and ladder shooting poses (see D-029).

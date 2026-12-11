@@ -115,8 +115,9 @@ namespace MMZ5.EditorTools
             v.wallTurn = Clip("WallTurn", Basic, 54, 54, 15, false);
             v.wallDashJump = Clip("WallDashJump", Basic, 55, 58, 15, true, 1);
             v.climb = ClipOf("Climb", 10, true, 64, 65, 60, 61, 62, 63);
-            v.ladderEnter = ClipOf("LadderEnter", 22, false, 11, 21, 66, 64);
-            v.ladderExit = ClipOf("LadderExit", 22, false, 67, 66, 11, 0);
+            // The owner's own timing for getting on and off a ladder.
+            v.ladderEnter = ClipOf("LadderEnter", 12, false, 11, 66, 64);
+            v.ladderExit = ClipOf("LadderExit", 14, false, 67, 66, 11, 0);
             v.enterDoor = Clip("EnterDoor", Basic, 101, 107, 12, false);
             v.teleport = Clip("Teleport", Basic, 81, 100, 24, false);
             v.hurt = Clip("Hurt", Basic, 68, 70, 12, false);
