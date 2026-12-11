@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80f92a7b7aae9024281c04d78bcd662f, type: 3}
+  m_Name: SO_Anim_Zero_TripleRod_UpForward1
+  m_EditorClassIdentifier: MMZ5.Runtime::MMZ5.SpriteClip
+  frames:
+  - {fileID: -1158185765, guid: 4b631edfb140e5f42a2e6a2649296dfe, type: 3}
+  - {fileID: -737424141, guid: 4b631edfb140e5f42a2e6a2649296dfe, type: 3}
+  - {fileID: 955858681, guid: 4b631edfb140e5f42a2e6a2649296dfe, type: 3}
+  - {fileID: -222403919, guid: 4b631edfb140e5f42a2e6a2649296dfe, type: 3}
+  - {fileID: 185783662, guid: 4b631edfb140e5f42a2e6a2649296dfe, type: 3}
+  - {fileID: 1270711782, guid: 4b631edfb140e5f42a2e6a2649296dfe, type: 3}
+  - {fileID: -794700563, guid: 4b631edfb140e5f42a2e6a2649296dfe, type: 3}
+  - {fileID: -2075987429, guid: 4b631edfb140e5f42a2e6a2649296dfe, type: 3}
+  - {fileID: 1093407843, guid: 4b631edfb140e5f42a2e6a2649296dfe, type: 3}
+  - {fileID: -440303444, guid: 4b631edfb140e5f42a2e6a2649296dfe, type: 3}
+  fps: 20
+  loop: 0
+  loopStart: 0

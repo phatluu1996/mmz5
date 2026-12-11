@@ -76,7 +76,7 @@ namespace MMZ5.EditorTools
                 Debug.LogWarning("MMZ5: save the open scene first.");
                 return;
             }
-            foreach (var d in new[] { Out + "Clips", Out + "Attacks", Out + "Prefabs", "Assets/Game/Scenes" })
+            foreach (var d in new[] { Out + "Animations", Out + "AttackData", Out + "Prefabs", "Assets/Game/Scenes" })
                 Directory.CreateDirectory(d);
             AssetDatabase.Refresh();
             BuildSandbox(BuildPlayer());
@@ -87,7 +87,7 @@ namespace MMZ5.EditorTools
         [MenuItem("MMZ5/Build Player Only")]
         public static void BuildPlayerOnly()
         {
-            foreach (var d in new[] { Out + "Clips", Out + "Attacks", Out + "Prefabs" })
+            foreach (var d in new[] { Out + "Animations", Out + "AttackData", Out + "Prefabs" })
                 Directory.CreateDirectory(d);
             AssetDatabase.Refresh();
             BuildPlayer();
@@ -330,7 +330,7 @@ namespace MMZ5.EditorTools
         /// <summary>Saves a sword swing that shows its animation but hits nothing yet.</summary>
         static AttackMove Swing(string name, SpriteClip clip)
         {
-            var move = LoadOrCreate<AttackMove>(Out + "Attacks/SO_Attack_" + name + ".asset");
+            var move = LoadOrCreate<AttackMove>(Out + "AttackData/SO_AttackData_" + name + ".asset");
             move.clip = clip;
             move.activeFrames = new Vector2Int(-1, -1);
             EditorUtility.SetDirty(move);
@@ -583,7 +583,7 @@ namespace MMZ5.EditorTools
         /// <summary>Fills an attack from consecutive Z-Saber sprites.</summary>
         static AttackMove Attack(string name, int first, int last, int damage, int activeFrom, int activeTo, int chain)
         {
-            var move = LoadOrCreate<AttackMove>(Out + "Attacks/SO_Attack_" + name + ".asset");
+            var move = LoadOrCreate<AttackMove>(Out + "AttackData/SO_AttackData_" + name + ".asset");
             move.clip = Clip(name, Saber, first, last, 24, false);
             move.damage = damage;
             move.activeFrames = new Vector2Int(activeFrom, activeTo);
@@ -603,7 +603,7 @@ namespace MMZ5.EditorTools
         /// <summary>Writes the given sprites of a sheet into a clip asset.</summary>
         static SpriteClip Fill(string name, string sheet, float fps, bool loop, int loopStart, int[] indices)
         {
-            var clip = LoadOrCreate<SpriteClip>(Out + "Clips/SO_Clip_" + name + ".asset");
+            var clip = LoadOrCreate<SpriteClip>(Out + "Animations/SO_Anim_" + name + ".asset");
             var prefix = Path.GetFileNameWithoutExtension(sheet) + "_";
             var sprites = AssetDatabase.LoadAllAssetsAtPath(sheet).OfType<Sprite>().ToDictionary(s => s.name);
             clip.frames = indices.Select(i => sprites[prefix + i]).ToArray();

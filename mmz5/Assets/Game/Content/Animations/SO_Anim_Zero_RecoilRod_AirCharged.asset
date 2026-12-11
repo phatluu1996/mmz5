@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80f92a7b7aae9024281c04d78bcd662f, type: 3}
+  m_Name: SO_Anim_Zero_RecoilRod_AirCharged
+  m_EditorClassIdentifier: MMZ5.Runtime::MMZ5.SpriteClip
+  frames:
+  - {fileID: 1548320141, guid: 5e5893c0339eac344a6d097570d3efb2, type: 3}
+  - {fileID: 1253783018, guid: 5e5893c0339eac344a6d097570d3efb2, type: 3}
+  - {fileID: 1812246124, guid: 5e5893c0339eac344a6d097570d3efb2, type: 3}
+  - {fileID: 1461717045, guid: 5e5893c0339eac344a6d097570d3efb2, type: 3}
+  - {fileID: 1300458988, guid: 5e5893c0339eac344a6d097570d3efb2, type: 3}
+  - {fileID: 296343993, guid: 5e5893c0339eac344a6d097570d3efb2, type: 3}
+  - {fileID: 1326514251, guid: 5e5893c0339eac344a6d097570d3efb2, type: 3}
+  - {fileID: -581629843, guid: 5e5893c0339eac344a6d097570d3efb2, type: 3}
+  fps: 18.461538
+  loop: 0
+  loopStart: 0

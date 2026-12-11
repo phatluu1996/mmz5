@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80f92a7b7aae9024281c04d78bcd662f, type: 3}
+  m_Name: SO_Anim_Zero_BusterRun
+  m_EditorClassIdentifier: MMZ5.Runtime::MMZ5.SpriteClip
+  frames:
+  - {fileID: 1284249113, guid: cc99c52a51f0131489cd9710cebabcc0, type: 3}
+  - {fileID: -1789570521, guid: cc99c52a51f0131489cd9710cebabcc0, type: 3}
+  - {fileID: 1892292934, guid: cc99c52a51f0131489cd9710cebabcc0, type: 3}
+  - {fileID: -1267755531, guid: cc99c52a51f0131489cd9710cebabcc0, type: 3}
+  - {fileID: -724946859, guid: cc99c52a51f0131489cd9710cebabcc0, type: 3}
+  - {fileID: 1774041981, guid: cc99c52a51f0131489cd9710cebabcc0, type: 3}
+  - {fileID: -333298863, guid: cc99c52a51f0131489cd9710cebabcc0, type: 3}
+  - {fileID: 1798466338, guid: cc99c52a51f0131489cd9710cebabcc0, type: 3}
+  - {fileID: -2028809381, guid: cc99c52a51f0131489cd9710cebabcc0, type: 3}
+  - {fileID: 1607809115, guid: cc99c52a51f0131489cd9710cebabcc0, type: 3}
+  - {fileID: -158594509, guid: cc99c52a51f0131489cd9710cebabcc0, type: 3}
+  fps: 18
+  loop: 1
+  loopStart: 1
