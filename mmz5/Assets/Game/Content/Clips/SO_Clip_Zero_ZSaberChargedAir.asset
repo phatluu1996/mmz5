@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80f92a7b7aae9024281c04d78bcd662f, type: 3}
+  m_Name: SO_Clip_Zero_ZSaberChargedAir
+  m_EditorClassIdentifier: MMZ5.Runtime::MMZ5.SpriteClip
+  frames:
+  - {fileID: -1468111799, guid: 3546e4be38e07fb408314dc1e3474917, type: 3}
+  - {fileID: 1136944659, guid: 3546e4be38e07fb408314dc1e3474917, type: 3}
+  - {fileID: -1415534802, guid: 3546e4be38e07fb408314dc1e3474917, type: 3}
+  - {fileID: 1235841671, guid: 3546e4be38e07fb408314dc1e3474917, type: 3}
+  - {fileID: -371246624, guid: 3546e4be38e07fb408314dc1e3474917, type: 3}
+  - {fileID: -341049441, guid: 3546e4be38e07fb408314dc1e3474917, type: 3}
+  - {fileID: -471756490, guid: 3546e4be38e07fb408314dc1e3474917, type: 3}
+  fps: 23.333334
+  loop: 0
+  loopStart: 0

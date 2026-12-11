@@ -1,0 +1,1 @@
+{ "name": "MMZ5.Editor", "rootNamespace": "MMZ5.EditorTools", "references": ["MMZ5.Runtime", "Unity.RenderPipelines.Universal.2D.Runtime", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime"], "includePlatforms": ["Editor"], "autoReferenced": true }

@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29e0dc6d9296a8a419f505129e97ac6a, type: 3}
+  m_Name: SO_Zero_Tuning
+  m_EditorClassIdentifier: MMZ5.Runtime::MMZ5.PlayerTuning
+  runSpeed: 7.5
+  accelerationTime: 0
+  dashSpeed: 13.125
+  dashTime: 0.48333332
+  jumpHeight: 3.125
+  timeToApex: 0.33333334
+  maxFall: 26.25
+  jumpCut: 0
+  lateDashTime: 0.083333336
+  wallSlideSpeed: 5.625
+  wallJumpSpeed: 17.8125
+  wallPushTime: 0.11666667
+  wallJumpPushSpeed: 8.25
+  wallDashJumpPushSpeed: 16
+  wallJumpPushDelay: 0.016666668
+  wallDashJumpPushDelay: 0.016666668
+  wallJumpInputLock: 0.25
+  wallDashJumpInputLock: 0.4
+  wallKickGap: 0.34375
+  wallKickReach: 0.125
+  coyoteTime: 0.08
+  inputBuffer: 0.1
+  crouchHeight: 1
+  climbSpeed: 5.625
+  lowHealth: 4
+  knockbackSpeed: 3.75
+  hurtTime: 0.4
+  invincibleTime: 1.5
+  deathTime: 2
+  semiChargeTime: 0.6666667
+  fullChargeTime: 2
+  chargeGlowDelay: 0.3
+  shotSpeed: 17.8125
+  semiShotSpeed: 22.5
+  fullShotSpeed: 26.25
+  maxShots: 3
+  shotInterval: 0.1
+  shootPoseTime: 0.4
+  shotLife: 1
+  dashSlashSlideTime: 0.26666668
+  doorTravelTime: 0.25

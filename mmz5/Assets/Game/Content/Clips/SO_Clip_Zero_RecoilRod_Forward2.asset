@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80f92a7b7aae9024281c04d78bcd662f, type: 3}
+  m_Name: SO_Clip_Zero_RecoilRod_Forward2
+  m_EditorClassIdentifier: MMZ5.Runtime::MMZ5.SpriteClip
+  frames:
+  - {fileID: -418980030, guid: 5e5893c0339eac344a6d097570d3efb2, type: 3}
+  - {fileID: -1502069798, guid: 5e5893c0339eac344a6d097570d3efb2, type: 3}
+  - {fileID: -110352419, guid: 5e5893c0339eac344a6d097570d3efb2, type: 3}
+  - {fileID: -2034176981, guid: 5e5893c0339eac344a6d097570d3efb2, type: 3}
+  - {fileID: 1774682730, guid: 5e5893c0339eac344a6d097570d3efb2, type: 3}
+  - {fileID: -1661419929, guid: 5e5893c0339eac344a6d097570d3efb2, type: 3}
+  - {fileID: 470531502, guid: 5e5893c0339eac344a6d097570d3efb2, type: 3}
+  - {fileID: -62654793, guid: 5e5893c0339eac344a6d097570d3efb2, type: 3}
+  fps: 24
+  loop: 0
+  loopStart: 0

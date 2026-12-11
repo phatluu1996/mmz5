@@ -1,0 +1,30 @@
+# Local safety copies
+/backup/
+
+# Unity generated
+/mmz5/[Ll]ibrary/
+/mmz5/[Tt]emp/
+/mmz5/[Oo]bj/
+/mmz5/[Bb]uild*/
+/mmz5/[Ll]ogs/
+/mmz5/[Uu]ser[Ss]ettings/
+/mmz5/[Rr]ecordings/
+/mmz5/*.csproj
+/mmz5/*.sln
+/mmz5/*.slnx
+
+# Editors and tools
+.vs/
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+
+# Claude Code personal settings
+.claude/settings.local.json
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key

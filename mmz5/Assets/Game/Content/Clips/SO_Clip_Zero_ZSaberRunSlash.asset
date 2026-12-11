@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80f92a7b7aae9024281c04d78bcd662f, type: 3}
+  m_Name: SO_Clip_Zero_ZSaberRunSlash
+  m_EditorClassIdentifier: MMZ5.Runtime::MMZ5.SpriteClip
+  frames:
+  - {fileID: 225288941, guid: 6b8bff1532b58f742a4f825c068900c6, type: 3}
+  - {fileID: 2103409303, guid: 6b8bff1532b58f742a4f825c068900c6, type: 3}
+  - {fileID: 7455082, guid: 6b8bff1532b58f742a4f825c068900c6, type: 3}
+  - {fileID: -1784846501, guid: 6b8bff1532b58f742a4f825c068900c6, type: 3}
+  - {fileID: -194411308, guid: 6b8bff1532b58f742a4f825c068900c6, type: 3}
+  - {fileID: 118325481, guid: 6b8bff1532b58f742a4f825c068900c6, type: 3}
+  - {fileID: -2003178144, guid: 6b8bff1532b58f742a4f825c068900c6, type: 3}
+  - {fileID: -1688572860, guid: 6b8bff1532b58f742a4f825c068900c6, type: 3}
+  - {fileID: 217266531, guid: 6b8bff1532b58f742a4f825c068900c6, type: 3}
+  - {fileID: -427389221, guid: 6b8bff1532b58f742a4f825c068900c6, type: 3}
+  - {fileID: -2105692375, guid: 6b8bff1532b58f742a4f825c068900c6, type: 3}
+  fps: 18
+  loop: 1
+  loopStart: 1

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ba kiểu nền lưới parallax</title>
+<meta name="claude:search" content="A playable comparison of three parallax grid backgrounds for a 2D action platformer test room. Move a placeholder block through a small course, or let it run by itself, and switch between a single grid, three grids at different depths, and a drifting grid with travelling pulses. Teal test-chamber look, in Vietnamese. Also: parallax scrolling demo, debug room background prototype.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Be+Vietnam+Pro:wght@400;600&display=swap">
+<style>
+/* VOICE a game workshop
+   IDEA the same test room seen through three different back walls
+   PICTURE the playable room on top, the three choices as cards under it
+   COLOUR deep teal chamber, chalk text; coral, yellow and sky name the versions
+   TYPE Chakra Petch + Be Vietnam Pro
+   LAYOUT title and switch, room, then three trade-off cards; stacked on a phone */
+:root{color-scheme:dark;--bg:#0b4a49;--deep:#073534;--ink:#eff7ef;--soft:#b5d3cb;--a:#ff7a5c;--b:#ffd84d;--c:#7fd0ff;
+  --display:"Chakra Petch",system-ui,sans-serif;--body:"Be Vietnam Pro",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);overflow-x:clip}
+main{max-width:1180px;margin:auto;padding:20px max(3vw,16px) 40px;display:grid;gap:18px}
+h1,h2,button{font-family:var(--display)}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:20px;margin:0;line-height:1.2}
+p{margin:0}
+.lede{color:var(--soft);max-width:65ch}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+button{font-size:16px;font-weight:700;color:var(--ink);background:var(--deep);border:2px solid transparent;border-radius:6px;padding:9px 14px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.pick[data-v="a"]{border-color:var(--a)} .pick[data-v="b"]{border-color:var(--b)} .pick[data-v="c"]{border-color:var(--c)}
+.pick[aria-pressed="true"][data-v="a"]{background:var(--a);color:#2a0d05}
+.pick[aria-pressed="true"][data-v="b"]{background:var(--b);color:#2b2300}
+.pick[aria-pressed="true"][data-v="c"]{background:var(--c);color:#04263a}
+.ghost{border-color:var(--soft);font-weight:600}
+.ghost[aria-pressed="true"]{background:var(--soft);color:var(--deep)}
+.stage{background:var(--deep);border-radius:8px;padding:8px}
+canvas{display:block;width:100%;height:auto;image-rendering:pixelated;border-radius:4px;background:#0a1720;touch-action:none}
+.pads{display:none;gap:10px;justify-content:space-between;margin-top:8px}
+.pads button{flex:1;padding:14px 0;font-size:18px;user-select:none;-webkit-user-select:none}
+@media (pointer:coarse){.pads{display:flex}}
+.hint{color:var(--soft);font-size:14px}
+.cards{display:grid;gap:14px;grid-template-columns:repeat(3,1fr)}
+@media (max-width:820px){.cards{grid-template-columns:1fr}}
+.card{background:var(--deep);border-radius:8px;padding:16px;display:grid;gap:10px;align-content:start;border-top:5px solid var(--soft)}
+.card[data-v="a"]{border-top-color:var(--a)} .card[data-v="b"]{border-top-color:var(--b)} .card[data-v="c"]{border-top-color:var(--c)}
+.card.on{outline:2px solid var(--ink)}
+.card ul{margin:0;padding-left:18px;display:grid;gap:4px}
+.card .k{font-family:var(--display);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.card .cost{font-size:14px;color:var(--soft)}
+</style>
+</head>
+<body>
+<main>
+  <header style="display:grid;gap:8px">
+    <h1>Ba kiểu nền lưới parallax</h1>
+    <p class="lede">Cùng một phòng thử, ba bức tường nền khác nhau. Lưới trôi chậm hơn mặt đất nên tạo cảm giác có chiều sâu. Chọn một kiểu để mình dựng vào <code>SCN_Sandbox</code>.</p>
+  </header>
+
+  <div class="bar" role="group" aria-label="Chọn kiểu nền">
+    <button class="pick" data-v="a" aria-pressed="true">A · Một lớp</button>
+    <button class="pick" data-v="b" aria-pressed="false">B · Ba lớp sâu dần</button>
+    <button class="pick" data-v="c" aria-pressed="false">C · Lưới trôi có xung</button>
+    <button class="ghost" id="auto" aria-pressed="true">Tự chạy</button>
+  </div>
+
+  <section class="stage" aria-label="Phòng thử">
+    <canvas id="view" width="456" height="256"></canvas>
+    <div class="pads" aria-hidden="true">
+      <button data-pad="left">◀</button><button data-pad="jump">Nhảy</button><button data-pad="right">▶</button>
+    </div>
+  </section>
+  <p class="hint">A/D hoặc mũi tên để chạy, K hoặc phím cách để nhảy, phím 1 2 3 để đổi kiểu. Khung nhìn cao 16 ô như camera trong game; khối hộp chỉ là hình giữ chỗ.</p>
+
+  <section class="cards" aria-label="So sánh ba kiểu">
+    <article class="card on" data-v="a">
+      <h2>A · Một lớp</h2>
+      <p>Một tấm lưới 2 ô, trôi bằng nửa tốc độ camera.</p>
+      <div><span class="k">Được</span><ul><li>Sạch, không tranh chỗ với nhân vật và đạn</li><li>Dễ đếm khoảng cách khi chỉnh vật lý</li></ul></div>
+      <div><span class="k">Mất</span><ul><li>Chiều sâu ít, nền hơi phẳng</li></ul></div>
+      <p class="cost">Trong Unity: 1 sprite lát gạch và 1 script nhỏ.</p>
+    </article>
+    <article class="card" data-v="b">
+      <h2>B · Ba lớp sâu dần</h2>
+      <p>Ba tấm lưới cỡ 4, 2 và 1 ô. Tấm càng xa càng mờ và trôi càng chậm.</p>
+      <div><span class="k">Được</span><ul><li>Chiều sâu rõ nhất, nhất là khi lướt</li><li>Vẫn đứng yên khi nhân vật đứng yên</li></ul></div>
+      <div><span class="k">Mất</span><ul><li>Nhiều đường kẻ hơn, dễ rối nếu để đậm</li></ul></div>
+      <p class="cost">Trong Unity: 3 sprite lát gạch, dùng chung script của A.</p>
+    </article>
+    <article class="card" data-v="c">
+      <h2>C · Lưới trôi có xung</h2>
+      <p>Hai tấm lưới tự trôi chéo rất chậm, thỉnh thoảng có vệt sáng chạy dọc đường kẻ.</p>
+      <div><span class="k">Được</span><ul><li>Phòng trông sống, hợp không khí không gian mạng</li></ul></div>
+      <div><span class="k">Mất</span><ul><li>Nền chuyển động cả khi đứng yên, dễ gây phân tâm</li><li>Khó dùng làm thước đo khi chỉnh vật lý</li></ul></div>
+      <p class="cost">Trong Unity: 2 sprite lát gạch, script trôi, và một lớp hiệu ứng vệt sáng.</p>
+    </article>
+  </section>
+</main>
+
+<script>
+(() => {
+  const PX = 16, W = 456, H = 256;
+  const canvas = document.getElementById('view');
+  const g = canvas.getContext('2d');
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // The room, in units. y grows upward; the floor's top is y = 0.
+  const ROOM = 96;
+  const blocks = [
+    [0, -5, ROOM, 5], [-2, 0, 2, 20], [ROOM, 0, 2, 20],
+    [14, 0, 4, 2], [18, 0, 4, 4], [30, 5, 6, .5], [40, 8, 6, .5],
+    [52, 0, 3, 6], [60, 0, 2, 3], [70, 4, 8, .5], [84, 0, 5, 3],
+  ];
+  const hero = { x: 6, y: 0, vx: 0, vy: 0, w: .9, h: 2, ground: true, face: 1 };
+  const cam = { x: 0, y: 0 };
+  const keys = { left: false, right: false, jump: false };
+  let version = 'a', auto = !calm, autoDir = 1, time = 0;
+
+  const RUN = 7.5, JUMP = 18.75, GRAVITY = 56.25, FALL = 26.25;
+
+  function hits(x, y) {
+    for (const [bx, by, bw, bh] of blocks)
+      if (x + hero.w / 2 > bx && x - hero.w / 2 < bx + bw && y + hero.h > by && y < by + bh) return [bx, by, bw, bh];
+    return null;
+  }
+
+  function step(dt) {
+    let move = (keys.right ? 1 : 0) - (keys.left ? 1 : 0), jump = keys.jump;
+    if (auto) {
+      move = autoDir;
+      // Jump when a wall is just ahead, and turn round at the ends of the room.
+      const ahead = hits(hero.x + autoDir * 1.2, hero.y + .1);
+      jump = !!ahead || hero.vy > 0;
+      if (hero.x > ROOM - 3) autoDir = -1;
+      if (hero.x < 3) autoDir = 1;
+    }
+    if (move) hero.face = move;
+    hero.vx = move * RUN;
+    if (jump && hero.ground) { hero.vy = JUMP; hero.ground = false; }
+    if (!jump && hero.vy > 0) hero.vy = 0;
+    hero.vy = Math.max(hero.vy - GRAVITY * dt, -FALL);
+
+    let nx = hero.x + hero.vx * dt, b = hits(nx, hero.y);
+    if (b) nx = hero.vx > 0 ? b[0] - hero.w / 2 : b[0] + b[2] + hero.w / 2;
+    hero.x = nx;
+    let ny = hero.y + hero.vy * dt; b = hits(hero.x, ny);
+    hero.ground = false;
+    if (b) {
+      if (hero.vy <= 0) { ny = b[1] + b[3]; hero.ground = true; } else ny = b[1] - hero.h;
+      hero.vy = 0;
+    }
+    hero.y = ny;
+
+    const halfW = W / PX / 2, halfH = H / PX / 2;
+    const tx = Math.min(Math.max(hero.x, halfW - 2), ROOM + 2 - halfW);
+    const ty = Math.max(hero.y + 3, halfH - 3);
+    cam.x += (tx - cam.x) * Math.min(1, dt * 8);
+    cam.y += (ty - cam.y) * Math.min(1, dt * 6);
+  }
+
+  // Draws one grid. `cell` is in pixels; `depth` is how much of the camera's movement it follows (0 = fixed, 1 = with the room).
+  function grid(cell, depth, color, alpha, driftX = 0, driftY = 0, major = 0) {
+    const ox = -((cam.x * PX * depth + driftX) % cell + cell) % cell;
+    const oy = ((cam.y * PX * depth + driftY) % cell + cell) % cell;
+    const firstCol = Math.floor((cam.x * PX * depth + driftX) / cell), firstRow = Math.floor((cam.y * PX * depth + driftY) / cell);
+    g.fillStyle = color;
+    for (let x = ox, i = 0; x < W; x += cell, i++) {
+      g.globalAlpha = major && (firstCol + i + 1) % major === 0 ? Math.min(1, alpha * 2.2) : alpha;
+      g.fillRect(Math.round(x), 0, 1, H);
+    }
+    for (let y = oy - cell, j = 0; y < H; y += cell, j++) {
+      g.globalAlpha = major && (firstRow - j + 1) % major === 0 ? Math.min(1, alpha * 2.2) : alpha;
+      g.fillRect(0, Math.round(y), W, 1);
+    }
+    g.globalAlpha = 1;
+    return { ox, oy };
+  }
+
+  // Short bright streaks that travel along the lines of a grid.
+  const pulses = Array.from({ length: 7 }, (_, i) => ({ line: i * 3 + 1, pos: i * 97 % 500, speed: 60 + i * 23 % 70, vertical: i % 2 === 0 }));
+  function drawPulses(cell, o) {
+    g.fillStyle = '#bff3ff';
+    for (const p of pulses) {
+      const along = (p.pos + time * p.speed) % ((p.vertical ? H : W) + 120) - 60;
+      const across = ((p.line * cell) % ((p.vertical ? W : H) + cell)) + (p.vertical ? o.ox : o.oy - cell);
+      for (let k = 0; k < 28; k++) {
+        g.globalAlpha = (1 - k / 28) * .8;
+        if (p.vertical) g.fillRect(Math.round(across), Math.round(along - k), 1, 1);
+        else g.fillRect(Math.round(along - k), Math.round(across), 1, 1);
+      }
+    }
+    g.globalAlpha = 1;
+  }
+
+  function draw() {
+    g.fillStyle = '#0a1720'; g.fillRect(0, 0, W, H);
+    if (version === 'a') grid(32, .5, '#3f7f8f', .55, 0, 0, 4);
+    if (version === 'b') {
+      grid(64, .2, '#2c5d77', .45);
+      grid(32, .45, '#3f8a96', .4);
+      grid(16, .7, '#6fc3bd', .22);
+    }
+    if (version === 'c') {
+      const d = calm ? 0 : time;
+      grid(48, .25, '#2c5d77', .5, d * 5, d * 3);
+      const o = grid(24, .6, '#4aa7c2', .34, d * 11, d * 7, 4);
+      if (!calm) drawPulses(24, o);
+    }
+
+    const sx = x => Math.round((x - cam.x) * PX + W / 2), sy = y => Math.round(H / 2 - (y - cam.y) * PX);
+    for (const [bx, by, bw, bh] of blocks) {
+      const thin = bh < 1;
+      g.fillStyle = thin ? '#5a9a8c' : '#47546f';
+      g.fillRect(sx(bx), sy(by + bh), Math.round(bw * PX), Math.round(bh * PX));
+      g.fillStyle = thin ? '#8fd0bf' : '#6b7a9a';
+      g.fillRect(sx(bx), sy(by + bh), Math.round(bw * PX), 2);
+    }
+    // The placeholder runner: a plain block with a visor so its facing shows.
+    const hx = sx(hero.x - hero.w / 2), hy = sy(hero.y + hero.h), hw = Math.round(hero.w * PX), hh = Math.round(hero.h * PX);
+    g.fillStyle = '#ffd84d'; g.fillRect(hx, hy, hw, hh);
+    g.fillStyle = '#2b2300'; g.fillRect(hero.face > 0 ? hx + hw - 6 : hx + 1, hy + 6, 5, 4);
+  }
+
+  let last = performance.now();
+  function frame(now) {
+    const dt = Math.min(.05, (now - last) / 1000); last = now; time += dt;
+    for (let t = dt; t > 0; t -= 1 / 120) step(Math.min(t, 1 / 120));
+    draw();
+    requestAnimationFrame(frame);
+  }
+
+  function choose(v) {
+    version = v;
+    document.querySelectorAll('.pick').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === v));
+    document.querySelectorAll('.card').forEach(c => c.classList.toggle('on', c.dataset.v === v));
+  }
+  const autoButton = document.getElementById('auto');
+  function setAuto(on) { auto = on; autoButton.setAttribute('aria-pressed', on); }
+  setAuto(auto);
+
+  document.querySelectorAll('.pick').forEach(b => b.addEventListener('click', () => choose(b.dataset.v)));
+  autoButton.addEventListener('click', () => setAuto(!auto));
+
+  const map = { ArrowLeft: 'left', a: 'left', A: 'left', ArrowRight: 'right', d: 'right', D: 'right', k: 'jump', K: 'jump', ' ': 'jump', ArrowUp: 'jump', w: 'jump', W: 'jump' };
+  addEventListener('keydown', e => {
+    if (e.target.closest && e.target.closest('button') && e.key === ' ') return;
+    if ('123'.includes(e.key) && e.key.length === 1) { choose('abc'['123'.indexOf(e.key)]); return; }
+    const k = map[e.key]; if (!k) return;
+    keys[k] = true; setAuto(false); e.preventDefault();
+  });
+  addEventListener('keyup', e => { const k = map[e.key]; if (k) keys[k] = false; });
+  document.querySelectorAll('[data-pad]').forEach(b => {
+    const k = b.dataset.pad;
+    b.addEventListener('pointerdown', e => { keys[k] = true; setAuto(false); e.preventDefault(); });
+    for (const up of ['pointerup', 'pointercancel', 'pointerleave']) b.addEventListener(up, () => { keys[k] = false; });
+  });
+
+  cam.x = hero.x; cam.y = 5;
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+{ "name": "MMZ5.Runtime", "rootNamespace": "MMZ5", "references": ["Unity.InputSystem"], "autoReferenced": true }

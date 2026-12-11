@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80f92a7b7aae9024281c04d78bcd662f, type: 3}
+  m_Name: SO_Clip_Zero_TripleRod_AirDown
+  m_EditorClassIdentifier: MMZ5.Runtime::MMZ5.SpriteClip
+  frames:
+  - {fileID: -1626446528, guid: 4b631edfb140e5f42a2e6a2649296dfe, type: 3}
+  - {fileID: -1354324619, guid: 4b631edfb140e5f42a2e6a2649296dfe, type: 3}
+  - {fileID: -1866524900, guid: 4b631edfb140e5f42a2e6a2649296dfe, type: 3}
+  - {fileID: 966956872, guid: 4b631edfb140e5f42a2e6a2649296dfe, type: 3}
+  - {fileID: 1505187375, guid: 4b631edfb140e5f42a2e6a2649296dfe, type: 3}
+  - {fileID: -225782031, guid: 4b631edfb140e5f42a2e6a2649296dfe, type: 3}
+  - {fileID: -715654475, guid: 4b631edfb140e5f42a2e6a2649296dfe, type: 3}
+  - {fileID: -1373663863, guid: 4b631edfb140e5f42a2e6a2649296dfe, type: 3}
+  - {fileID: 1314348105, guid: 4b631edfb140e5f42a2e6a2649296dfe, type: 3}
+  - {fileID: 2097123877, guid: 4b631edfb140e5f42a2e6a2649296dfe, type: 3}
+  - {fileID: -250175822, guid: 4b631edfb140e5f42a2e6a2649296dfe, type: 3}
+  fps: 20
+  loop: 0
+  loopStart: 0

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ba bản di chuyển</title>
+<meta name="claude:search" content="A playable comparison of three movement feels for a 2D action platformer. Run, jump, dash and wall jump through a small test course with the keyboard or touch buttons, switch between the three versions, and see the other two as ghosts. Teal test-chamber look, in Vietnamese. Also: game feel prototype, platformer controller demo.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Be+Vietnam+Pro:wght@400;600&display=swap">
+<style>
+/* VOICE a game workshop
+   IDEA a test chamber where three runners take the same orders
+   PICTURE the playable course, with two ghosts beside the runner
+   COLOUR deep teal chamber, chalk text; coral, yellow and sky for the versions
+   TYPE Chakra Petch + Be Vietnam Pro
+   LAYOUT title and versions, course, then jump arcs beside the numbers; stacked on a phone */
+:root{color-scheme:dark;--bg:#0b4a49;--deep:#073534;--ink:#eff7ef;--soft:#b5d3cb;--a:#ff7a5c;--b:#ffd84d;--c:#7fd0ff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:auto;padding:20px max(3vw,16px) 40px}
+h1,h2,button{font-family:"Chakra Petch",system-ui,sans-serif}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.05;margin:0 0 4px}
+h2{font-size:24px;line-height:1.15;margin:0 0 10px}
+p{margin:0 0 12px;max-width:66ch}
+button{font-size:16px;font-weight:700;min-height:44px;border:2px solid var(--soft);border-radius:10px;background:transparent;color:var(--ink);cursor:pointer;padding:6px 14px}
+button:hover{background:#ffffff14}
+button:focus-visible,canvas:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.vers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0 10px}
+.vers button{text-align:left;border-color:var(--k);line-height:1.25}
+.vers small{display:block;font:400 14px/1.35 "Be Vietnam Pro",sans-serif}
+.vers [aria-pressed=true]{background:var(--k);color:#062625}
+.stage{position:relative;height:clamp(300px,46vh,460px);border-radius:14px;overflow:hidden;background:var(--deep);border:3px solid #062b2a}
+canvas{display:block;width:100%;height:100%;touch-action:none}
+.hint{position:absolute;left:12px;top:10px;background:#062b2acc;padding:3px 10px;border-radius:8px;font-size:14px;pointer-events:none}
+.bar{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:10px 0 6px;font-size:15px}
+kbd{font:600 14px "Chakra Petch",monospace;background:var(--deep);border:1px solid var(--soft);border-radius:5px;padding:1px 7px;white-space:nowrap}
+label{display:inline-flex;gap:8px;align-items:center;min-height:44px;white-space:nowrap}
+input{width:20px;height:20px;accent-color:var(--b)}
+.pad{display:none;justify-content:space-between;gap:8px;margin-top:10px}
+.pad div{display:flex;gap:6px}
+.pad button{min-width:46px;min-height:56px;padding:4px 5px;touch-action:none;user-select:none}
+@media(pointer:coarse){.pad{display:flex}.keys{display:none}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:28px}
+.fig{position:relative;height:280px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:600 14px "Be Vietnam Pro",sans-serif;fill:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:8px 6px;border-bottom:1px solid #ffffff2b;text-align:right}
+th:first-child,td:first-child{text-align:left}
+thead th{font-family:"Chakra Petch",sans-serif}
+.pros{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px}
+.pros h2{color:var(--k)}
+.pros p{margin-bottom:8px}
+@media(max-width:600px){.two,.pros{grid-template-columns:minmax(0,1fr)}.vers{gap:6px}.pad{gap:6px}.pad div{gap:4px}.pad button{font-size:15px}.vers button{padding:6px 8px}.vers small{font-size:13px}table{font-size:14px}}
+</style>
+</head>
+<body>
+<main>
+<h1>Ba bản di chuyển</h1>
+<p>Cả ba chạy, dừng và đổi hướng tức thì. Khác nhau ở tốc độ, độ cao nhảy và cách rơi. Nhân vật trong bản thử chỉ là hình tạm.</p>
+<div class="vers" id="vers"></div>
+<div class="stage"><canvas id="game" tabindex="0" aria-label="Phòng thử di chuyển"></canvas><div class="hint" id="hint" aria-live="polite"></div></div>
+<div class="pad" id="pad">
+ <div><button data-k="left" aria-label="Trái">◀</button><button data-k="down" aria-label="Xuống">▼</button><button data-k="right" aria-label="Phải">▶</button></div>
+ <div><button data-k="attack">Chém</button><button data-k="dash">Lướt</button><button data-k="jump">Nhảy</button></div>
+</div>
+<div class="bar">
+ <span class="keys"><kbd>WASD</kbd> hoặc <kbd>mũi tên</kbd> đi, <kbd>J</kbd> chém, <kbd>K</kbd> nhảy, <kbd>L</kbd> giữ để lướt (hoặc nhấp đôi hướng), <kbd>S</kbd>+<kbd>K</kbd> rơi qua bệ, <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> đổi bản</span>
+ <label for="ghost"><input type="checkbox" id="ghost" checked>Hiện hai bản kia làm bóng mờ</label>
+ <button id="reset">Về vạch xuất phát (R)</button>
+</div>
+<section class="two">
+ <div><h2>Nhảy lướt: bản Nhanh bay xa nhất</h2><div class="fig"><svg id="arc" role="img" aria-label="Quỹ đạo nhảy lướt của ba bản"></svg></div></div>
+ <div><h2>Con số đằng sau</h2><table><thead id="th"></thead><tbody id="tb"></tbody></table></div>
+</section>
+<section class="pros" id="pros"></section>
+</main>
+<script>
+{
+const V=[
+ {id:'A',name:'Chuẩn',k:'--a',tag:'Gần bản đang có trong Unity',run:6,dash:13,h:3.5,t:.36,fall:1,max:22,slide:5,lock:.14,wall:8,
+  good:'Cân bằng, dễ làm quen. Map thiết kế theo bản này ít phải sửa nhất.',bad:'Không có nét riêng rõ rệt.'},
+ {id:'B',name:'Nhanh',k:'--b',tag:'Lao đi, nhảy cao, bay xa',run:7.5,dash:16,h:4,t:.32,fall:1,max:26,slide:4,lock:.1,wall:9.5,
+  good:'Phấn khích, hợp màn chạy đua "Ba Phút".',bad:'Dễ chạy quá đà vào địch. Map phải rộng hơn, camera phải nhìn xa hơn.'},
+ {id:'C',name:'Nặng',k:'--c',tag:'Chắc chân, rơi dứt khoát',run:5.2,dash:11.5,h:3.1,t:.36,fall:1.35,max:26,slide:6,lock:.18,wall:7,
+  good:'Hợp cốt truyện: thân xác Zero đang hỏng. Đấu boss dễ đọc đòn.',bad:'Kém bay bổng. Người quen Mega Man Zero có thể thấy ì.'}];
+for(const v of V){v.g=2*v.h/v.t**2;v.v0=v.g*v.t;v.air=v.t+v.t/Math.sqrt(v.fall)}
+const $=id=>document.getElementById(id),css=k=>getComputedStyle(document.documentElement).getPropertyValue(k).trim();
+const col=V.map(v=>css(v.k)),nf=(n,d=1)=>n.toFixed(d).replace('.',',');
+
+// Course: [x, y, width, height], y up. One-way platforms and one slope.
+const S=[[-6,-4,50,4],[47.2,-4,7.3,4],[61.5,-4,18.5,4],[-7,-4,1,18],[80,-4,1,18],[14,0,3,2],[33,3,1,8],[38,0,1,9]];
+const O=[[20,2.5,4],[25,5,4]],SL={x:10,w:4,h:2},W=.45,H=2;
+const spawn=()=>({x:1,y:0,vx:0,vy:0,f:1,g:true,st:'ground',t:0,coy:0,lock:0,cut:false,mom:false,drop:0,slash:0,jb:0,db:0,ab:0,side:0,wall:0});
+let sims=V.map(spawn),cur=0,demo=true,demoT=0,camX=0,camY=0;
+const hit=(x,y)=>S.find(r=>x+W>r[0]+1e-4&&x-W<r[0]+r[2]-1e-4&&y+H>r[1]+1e-4&&y<r[1]+r[3]-1e-4);
+const near=(p,s)=>!!hit(p.x+s*.06,p.y);
+const slope=x=>x>=SL.x&&x<=SL.x+SL.w?(x-SL.x)/SL.w*SL.h:null;
+
+function move(p,dt){
+ p.side=0;p.x+=p.vx*dt;let r=hit(p.x,p.y);
+ if(r){const top=r[1]+r[3];
+  if(p.vy<=0&&top-p.y<=.36&&!hit(p.x,top))p.y=top;
+  else{p.side=Math.sign(p.vx);p.x=p.side>0?r[0]-W:r[0]+r[2]+W}}
+ const y0=p.y,wasG=p.g;p.y+=p.vy*dt;p.g=false;r=hit(p.x,p.y);
+ if(r){if(p.vy<=0){p.y=r[1]+r[3];p.g=true}else{p.y=r[1]-H;p.vy=0}}
+ else if(p.vy<=0&&hit(p.x,p.y-.04)){const q=hit(p.x,p.y-.04);p.y=q[1]+q[3];p.g=true}
+ if(p.vy<=0&&p.drop<=0&&!p.g)for(const o of O)if(p.x+W>o[0]&&p.x-W<o[0]+o[2]&&y0>=o[1]-.02&&p.y<=o[1]+.04){p.y=o[1];p.g=true}
+ const s=slope(p.x);
+ if(s!==null&&p.vy<=0&&p.y<=s+(wasG?.35:.02)){p.y=s;p.g=true}
+}
+const onOneWay=p=>O.some(o=>p.x+W>o[0]&&p.x-W<o[0]+o[2]&&Math.abs(p.y-o[1])<.05);
+const set=(p,s)=>{p.st=s;p.t=0};
+const jump=(p,v,vx,vy)=>{p.vx=vx;p.vy=vy;set(p,'air');p.cut=true;p.coy=0;p.lock=0};
+const kick=(p,v,i,s)=>{p.mom=i.dash;jump(p,v,-s*(i.dash?v.dash:v.wall),v.v0*.9);p.f=-s;p.lock=v.lock};
+
+function step(p,v,i,dt){
+ p.t+=dt;p.drop-=dt;p.slash-=dt;p.coy-=dt;p.lock-=dt;
+ for(const[b,n]of[['jb','jp'],['db','dp'],['ab','ap']])p[b]=i[n]?.1:p[b]-dt;
+ const take=b=>p[b]>0?(p[b]=0,true):false;
+ if(p.st==='ground'){
+  p.mom=false;
+  if(!p.g){set(p,'air');p.coy=.08}
+  else{if(i.x)p.f=i.x;p.vx=i.x*v.run;p.vy=0;
+   if(take('ab'))p.slash=.26;
+   if(take('db'))set(p,'dash');
+   else if(take('jb')){if(i.y<0&&onOneWay(p)){p.drop=.18;set(p,'air')}else jump(p,v,p.vx,v.v0)}}
+ }else if(p.st==='dash'){
+  if(p.t<=dt&&i.x)p.f=i.x;
+  p.vx=p.f*v.dash;p.vy=0;
+  if(take('ab'))p.slash=.26;
+  if(take('jb')){p.mom=true;jump(p,v,p.vx,v.v0)}
+  else if(!p.g){p.mom=true;set(p,'air');p.coy=.08}
+  else if(p.t>=.45||!i.dash||i.x===-p.f||p.side===p.f)set(p,'ground');
+ }else if(p.st==='wall'){
+  p.vx=p.wall*.5;p.vy=-v.slide;p.mom=false;p.f=p.wall;
+  if(p.g)set(p,'ground');else if(take('jb'))kick(p,v,i,p.wall);
+  else if(i.x!==p.wall||!near(p,p.wall))set(p,'air');
+ }
+ if(p.st==='air'){
+  if(p.g&&p.vy<=0&&p.t>dt)set(p,'ground');
+  else{
+   if(p.coy>0&&take('jb')){p.vy=v.v0;p.cut=true;p.coy=0}
+   if(p.lock<=0){if(i.x)p.f=i.x;p.vx=i.x*(p.mom?v.dash:v.run)}
+   if(p.cut&&!i.jump&&p.vy>0){p.vy*=.4;p.cut=false}
+   p.vy=Math.max(p.vy-v.g*(p.vy<0?v.fall:1)*dt,-v.max);
+   if(take('ab'))p.slash=.26;
+   if(i.x&&p.lock<=0&&near(p,i.x)){if(take('jb'))kick(p,v,i,i.x);else if(p.vy<0){p.wall=i.x;set(p,'wall')}}
+  }
+ }
+ move(p,dt);
+ if(p.y<-5)Object.assign(p,spawn(),{x:p.x>55?52:42});
+}
+
+// Input: keyboard, touch, double tap, and a short demo until someone plays.
+const held={},KEY={KeyA:'left',ArrowLeft:'left',KeyD:'right',ArrowRight:'right',KeyW:'up',ArrowUp:'up',KeyS:'down',ArrowDown:'down',KeyJ:'attack',KeyK:'jump',KeyL:'dash'};
+let press={},tapDir='',tapAt=-9,tapHold='';
+function wake(){if(demo){demo=false;sims=V.map(spawn);hint()}}
+function down(k){
+ if(held[k])return;held[k]=true;
+ if(k==='jump')press.jp=1;if(k==='dash')press.dp=1;if(k==='attack')press.ap=1;
+ if(k==='left'||k==='right'){const n=performance.now()/1e3;if(tapDir===k&&n-tapAt<=.25){press.dp=1;tapHold=k;tapAt=-9}else tapAt=n;tapDir=k}
+}
+function up(k){held[k]=false;if(tapHold===k)tapHold=''}
+addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey)return;
+ if(e.code==='KeyR'){wake();restart();return}
+ const n='123'.indexOf(e.key);if(e.key.length===1&&n>=0){choose(n);return}
+ const k=KEY[e.code];if(!k)return;e.preventDefault();wake();down(k)});
+addEventListener('keyup',e=>{const k=KEY[e.code];if(k)up(k)});
+addEventListener('blur',()=>{for(const k in held)held[k]=false;tapHold=''});
+for(const b of $('pad').querySelectorAll('button')){
+ b.addEventListener('pointerdown',e=>{e.preventDefault();b.setPointerCapture(e.pointerId);wake();down(b.dataset.k)});
+ for(const n of['pointerup','pointercancel','lostpointercapture'])b.addEventListener(n,()=>up(b.dataset.k));
+ b.addEventListener('contextmenu',e=>e.preventDefault())}
+function intent(dt){
+ if(demo){demoT+=dt;const c=demoT%6.2;if(c<dt)sims=V.map(spawn);
+  const j=[[.5,.9],[2.3,2.7],[3.3,3.7]].find(a=>c>=a[0]&&c<a[1]),d=(c>=2.1&&c<2.7)||c>=3.1&&c<3.7;
+  return{x:c<4.6?1:0,y:0,jump:!!j,dash:d,jp:j&&c-j[0]<dt,dp:(c>=2.1&&c-2.1<dt)||(c>=3.1&&c-3.1<dt),ap:c>=1.5&&c-1.5<dt}}
+ const i={x:(held.right?1:0)-(held.left?1:0),y:held.down?-1:0,jump:held.jump,dash:held.dash||!!tapHold,...press};press={};return i}
+function restart(){sims=V.map(spawn)}
+function choose(n){cur=n;paintButtons();hint()}
+function hint(){$('hint').textContent=(demo?'Đang chạy mẫu. Bấm phím để chơi. ':'')+'Bản '+V[cur].id+': '+V[cur].name}
+$('vers').innerHTML=V.map((v,n)=>`<button id="v${v.id}" data-n="${n}" style="--k:var(${v.k})">${v.id}. ${v.name}<small>${v.tag}</small></button>`).join('');
+$('vers').addEventListener('click',e=>{const b=e.target.closest('button');if(b){choose(+b.dataset.n);$('game').focus({preventScroll:true})}});
+$('reset').addEventListener('click',()=>{wake();restart();$('game').focus({preventScroll:true})});
+$('ghost').addEventListener('change',e=>e.target.blur());
+function paintButtons(){for(const b of $('vers').children)b.setAttribute('aria-pressed',+b.dataset.n===cur)}
+
+// Drawing
+const cv=$('game'),cx=cv.getContext('2d');let cw=0,ch=0;
+const ro=new ResizeObserver(()=>{const d=Math.min(devicePixelRatio||1,2);cw=cv.clientWidth;ch=cv.clientHeight;cv.width=cw*d;cv.height=ch*d;cx.setTransform(d,0,0,d,0,0)});ro.observe(cv);
+function runner(p,c,a,u,X,Y){
+ cx.save();cx.globalAlpha=a;cx.translate(X(p.x),Y(p.y));cx.scale(p.f*u,-u);
+ const run=p.st==='ground'&&Math.abs(p.vx)>.1,s=run?Math.sin(p.x*2.6):0,air=p.st==='air';
+ const lean=p.st==='dash'?-.55:run?-.14:0;cx.rotate(lean);
+ cx.lineCap='round';cx.lineWidth=.32;cx.strokeStyle='#062b2a';
+ cx.beginPath();cx.moveTo(0,.85);cx.lineTo(air?.35:s*.5,air?.35:.12);cx.moveTo(0,.85);cx.lineTo(air?-.3:-s*.5,.12);cx.stroke();
+ cx.fillStyle=c;cx.beginPath();cx.roundRect(-.36,.72,.72,.72,.2);cx.fill();
+ cx.beginPath();cx.arc(.05,1.68,.36,0,7);cx.fill();
+ cx.fillStyle='#062b2a';cx.fillRect(.1,1.62,.28,.15);
+ if(p.slash>0){cx.globalAlpha=a*Math.min(1,p.slash*6);cx.strokeStyle='#fff';cx.lineWidth=.22;cx.beginPath();cx.arc(.3,1.1,1.5,-1.1,1.2);cx.stroke()}
+ cx.restore()}
+function draw(){
+ const u=ch/11.5,vw=cw/u,p=sims[cur];
+ const tx=Math.max(-6,Math.min(80-vw,p.x-vw*.4)),ty=Math.max(-2,p.y-5.5);
+ camX+=(tx-camX)*.14;camY+=(ty-camY)*.12;
+ const X=x=>(x-camX)*u,Y=y=>ch-(y-camY)*u;
+ cx.fillStyle='#0d5a58';cx.fillRect(0,0,cw,ch);
+ cx.strokeStyle='#ffffff12';cx.lineWidth=1;cx.beginPath();
+ for(let x=Math.ceil(camX/2)*2;x<camX+vw;x+=2){cx.moveTo(X(x),0);cx.lineTo(X(x),ch)}
+ for(let y=Math.ceil(camY/2)*2;y<camY+12;y+=2){cx.moveTo(0,Y(y));cx.lineTo(cw,Y(y))}cx.stroke();
+ const box=(x,y,w,h,f,e)=>{cx.fillStyle=f;cx.fillRect(X(x),Y(y+h),w*u,h*u);cx.fillStyle=e;cx.fillRect(X(x),Y(y+h),w*u,Math.max(3,u*.14))};
+ cx.fillStyle='#052423';cx.beginPath();cx.moveTo(X(SL.x),Y(0));cx.lineTo(X(SL.x+SL.w),Y(SL.h));cx.lineTo(X(SL.x+SL.w),Y(0));cx.fill();
+ cx.strokeStyle='#8fc7b8';cx.lineWidth=Math.max(3,u*.14);cx.beginPath();cx.moveTo(X(SL.x),Y(0));cx.lineTo(X(SL.x+SL.w),Y(SL.h));cx.stroke();
+ for(const r of S)box(...r,'#052423','#8fc7b8');
+ for(const o of O)box(o[0],o[1]-.35,o[2],.35,'#8fc7b8','#eff7ef');
+ cx.fillStyle='#b5d3cb';cx.font=`600 ${Math.max(13,u*.42)}px "Be Vietnam Pro",sans-serif`;cx.textAlign='center';
+ for(const[x,t]of[[12,'Dốc'],[24.5,'Bệ rơi qua được'],[36,'Bật tường'],[45.6,"Nhảy"],[58,'Nhảy lướt']])cx.fillText(t,X(x),Y(-1.1));
+ if($('ghost').checked)sims.forEach((q,n)=>{if(n!==cur)runner(q,col[n],.4,u,X,Y)});
+ runner(p,col[cur],1,u,X,Y)}
+
+// Comparison chart and table
+function arcs(){
+ const s=$('arc'),w=s.clientWidth,h=s.clientHeight,m={l:34,r:14,t:18,b:34};
+ const mx=12,my=4.6,X=x=>m.l+x/mx*(w-m.l-m.r),Y=y=>h-m.b-y/my*(h-m.t-m.b);let o='';
+ for(let y=0;y<=4;y+=2)o+=`<line x1="${m.l}" x2="${w-m.r}" y1="${Y(y)}" y2="${Y(y)}" stroke="#ffffff2b"/><text x="${m.l-8}" y="${Y(y)+5}" text-anchor="end">${y}</text>`;
+ for(let x=0;x<=12;x+=4)o+=`<text x="${X(x)}" y="${h-10}" text-anchor="middle">${x}${x===12?' ô':''}</text>`;
+ V.forEach((v,n)=>{let d='';for(let k=0;k<=60;k++){const t=v.air*k/60,y=t<v.t?v.v0*t-v.g*t*t/2:v.h-v.g*v.fall*(t-v.t)**2/2;d+=(k?'L':'M')+X(v.dash*t).toFixed(1)+' '+Y(Math.max(0,y)).toFixed(1)}
+  o+=`<path d="${d}" fill="none" stroke="${col[n]}" stroke-width="${n===1?5:4}" stroke-linecap="round"/><circle cx="${X(v.dash*v.t)}" cy="${Y(v.h)}" r="12" fill="${col[n]}"/><text x="${X(v.dash*v.t)}" y="${Y(v.h)+5}" text-anchor="middle" style="fill:#062625">${v.id}</text>`});
+ s.innerHTML=o}
+const ro2=new ResizeObserver(arcs);ro2.observe($('arc'));
+$('th').innerHTML='<tr><th>Đơn vị: ô 16 pixel</th>'+V.map((v,n)=>`<th style="color:${col[n]}">${v.name}</th>`).join('')+'</tr>';
+$('tb').innerHTML=[['Chạy (ô/giây)',v=>nf(v.run)],['Lướt (ô/giây)',v=>nf(v.dash)],['Nhảy cao (ô)',v=>nf(v.h)],['Nhảy xa khi chạy (ô)',v=>nf(v.run*v.air)],['Nhảy xa khi lướt (ô)',v=>nf(v.dash*v.air)],['Ở trên không (giây)',v=>nf(v.air,2)],['Trượt tường (ô/giây)',v=>nf(v.slide)]]
+ .map(([l,f])=>`<tr><td>${l}</td>${V.map(v=>`<td>${f(v)}</td>`).join('')}</tr>`).join('');
+$('pros').innerHTML=V.map(v=>`<div style="--k:var(${v.k})"><h2>${v.id}. ${v.name}${v.id==='A'?' (mình đề xuất)':''}</h2><p><b>Được:</b> ${v.good}</p><p><b>Mất:</b> ${v.bad}</p></div>`).join('');
+
+choose(0);
+let last=performance.now(),acc=0;const DT=1/60;
+function loop(now){acc=Math.min(acc+(now-last)/1e3,.1);last=now;
+ while(acc>=DT){const i=intent(DT);sims.forEach((p,n)=>step(p,V[n],i,DT));acc-=DT}
+ if(cw)draw();requestAnimationFrame(loop)}
+requestAnimationFrame(loop);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80f92a7b7aae9024281c04d78bcd662f, type: 3}
+  m_Name: SO_Clip_Zero_ZSaberChargedLadder
+  m_EditorClassIdentifier: MMZ5.Runtime::MMZ5.SpriteClip
+  frames:
+  - {fileID: -709716437, guid: 3546e4be38e07fb408314dc1e3474917, type: 3}
+  - {fileID: 72134757, guid: 3546e4be38e07fb408314dc1e3474917, type: 3}
+  - {fileID: -778306378, guid: 3546e4be38e07fb408314dc1e3474917, type: 3}
+  - {fileID: 1951988647, guid: 3546e4be38e07fb408314dc1e3474917, type: 3}
+  - {fileID: 1583220834, guid: 3546e4be38e07fb408314dc1e3474917, type: 3}
+  - {fileID: 302002615, guid: 3546e4be38e07fb408314dc1e3474917, type: 3}
+  - {fileID: 1923275230, guid: 3546e4be38e07fb408314dc1e3474917, type: 3}
+  - {fileID: 1090107519, guid: 3546e4be38e07fb408314dc1e3474917, type: 3}
+  fps: 17.142857
+  loop: 0
+  loopStart: 0
