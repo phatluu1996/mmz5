@@ -6,6 +6,8 @@ Status: **Accepted**, **Proposed** (waiting for the owner), **Superseded** (repl
 
 | ID | Decision | Status |
 |---|---|---|
+| D-032 | Animations and attacks are kept in `content.json`, which `ContentBuilder` rebuilds them from | Accepted |
+| D-031 | Animation Viewer: an editor window to play and edit sprite clips without entering Play mode, laid out as a classic timeline | Accepted |
 | D-030 | Triple Rod (as in Zero 1) and Recoil Rod (as in Zero 3): animations, aiming and their own movement; two keys step through the weapons | Accepted |
 | D-029 | Z-Saber and Buster Shot animations in every posture, main and sub weapon, charging | Accepted |
 | D-028 | Wall jumps start pushing on their 2nd frame | Accepted |
@@ -38,6 +40,38 @@ Status: **Accepted**, **Proposed** (waiting for the owner), **Superseded** (repl
 | D-001 | Canon research comes first | Accepted |
 
 ---
+
+## D-032 Animations and attacks are kept in a content file
+2026-12-11 · Accepted
+
+- **Asked for:** the owner edits animations by hand, and `ContentBuilder` used to write its own numbers over them on every build, so each edit had to be copied into the builder's code. The owner asked for the edits to go to a JSON file that the builder loads, for the attack data as well.
+- **Decided:** `Assets/Game/Content/content.json` holds every animation (sheet, sprites by name, fps, loop, loop start) and every attack (clip, damage, hit area, active frames, chain frame).
+  - Saving a clip or an attack asset rewrites the file by itself (`ContentAutoExport`), whether the edit was made in the Animation Viewer or the Inspector.
+  - A build ends by making the assets what the file says (`ContentStore.ApplyAll`). The numbers in `ContentBuilder` now only start a new animation or attack off; once it is in the file, the file decides.
+  - A build first writes down assets with unsaved changes, so those are not lost either.
+  - To change an existing animation or attack outside Unity, edit the file and build, or use `MMZ5/Content Data/Apply JSON to Assets`.
+- **Mind:** sprites are written by name. After renaming or re-cutting a sheet the file must follow; a build reports the sprites it cannot find and leaves that clip as it is.
+- **Not covered:** `SO_Zero_Tuning` (the builder never overwrote it), `SO_Zero_Visuals` and the prefabs (still built from code).
+- **Checked:** 111 edit mode tests pass (5 new). In Unity: the file was written with 94 clips and 14 attacks; a value changed in the file was taken by the build in place of the builder's own; with the file put back, two builds left every asset and the file unchanged. Not checked: the automatic rewrite after a save made by hand in the editor.
+
+## D-031 Animation Viewer editor window
+2026-12-11 · Accepted
+
+- **Asked for:** the game plays `SpriteClip` assets with its own animator, so Unity's Animation window cannot show them. The owner wants an editor window that does: play, pause, step, change speed, edit fps, loop and loop start, and add, remove and reorder sprites.
+- **Owner's choices so far:** view and edit (no gun, blade or hit area overlays); a window of its own, not an Inspector panel; three layouts to choose from first.
+- **Three layouts,** working in `docs/showcase/D-031-animation-viewer/index.html` with the 20 clips of the base sheet:
+  - **A, classic timeline:** clip list, preview, properties, and a timeline whose frames are as wide as they last. Closest to the Animation window; needs a wide window.
+  - **B, filmstrip:** frames as large cards that wrap; easiest to reorder; lengths are read as numbers only.
+  - **C, narrow column:** 330 pixels wide, docks beside the Inspector, scrubs with a slider; the tightest for editing.
+- **Chosen:** A, the classic timeline.
+- **Built as:** `MMZ5/Animation Viewer` (`Editor/AnimationViewer`).
+  - `AnimationViewerWindow` draws the window: searchable clip list, preview on a ground line at a whole-pixel zoom, the clip's values, and a timeline where each sprite is as wide as it lasts, with the looping part marked.
+  - `ClipFrames` holds the changes to a clip's sprite list (move, insert, duplicate, replace, remove) and `ClipPlayback` the preview clock; both are plain logic with tests. The preview asks `SpriteClip.FrameAt` for the sprite, so it shows what the game shows.
+  - Changes are written into the asset with undo. Sprites are added from the object picker or dragged in from the Project window. Space plays, the arrow keys step, Delete removes.
+  - `MMZ5.Tests` now also references `MMZ5.Editor`.
+- **Left out:** the gun, blade and hit area overlays (owner's choice); marks on the timeline for the frames that `AttackData` and the rods depend on.
+- **Mind when editing clips:** nothing is attached to a frame as an event. The sword reads frame numbers from its `AttackData` (`activeFrames`, `chainFrame`), so adding or removing sprites before those frames moves the hit and the chain; the rods use a share of the clip's length, which follows any change.
+- **Checked:** 106 edit mode tests pass (8 new). Opened in Unity and captured while playing a clip. Not checked by hand: dragging sprites on the timeline, dropping from the Project window, the object picker and undo.
 
 ## D-030 Triple Rod and Recoil Rod
 2026-12-11 · Accepted

@@ -67,7 +67,7 @@ namespace MMZ5.EditorTools
         /// <summary>The hero's hit points.</summary>
         const int HeroHealth = 16;
 
-        /// <summary>Rebuilds everything. Existing assets are overwritten.</summary>
+        /// <summary>Rebuilds everything. Animations and attacks follow the content file; the test room is made anew.</summary>
         [MenuItem("MMZ5/Build Player and Sandbox")]
         public static void BuildAll()
         {
@@ -79,8 +79,9 @@ namespace MMZ5.EditorTools
             foreach (var d in new[] { Out + "Animations", Out + "AttackData", Out + "Prefabs", "Assets/Game/Scenes" })
                 Directory.CreateDirectory(d);
             AssetDatabase.Refresh();
+            ContentStore.ExportUnsaved();
             BuildSandbox(BuildPlayer());
-            AssetDatabase.SaveAssets();
+            FinishContent();
         }
 
         /// <summary>Rebuilds the hero's assets and prefab and leaves the test room as it is, hand edits included.</summary>
@@ -90,8 +91,20 @@ namespace MMZ5.EditorTools
             foreach (var d in new[] { Out + "Animations", Out + "AttackData", Out + "Prefabs" })
                 Directory.CreateDirectory(d);
             AssetDatabase.Refresh();
+            ContentStore.ExportUnsaved();
             BuildPlayer();
+            FinishContent();
+        }
+
+        /// <summary>
+        /// Gives the content file the last word and saves. The numbers in this class only start an animation or an
+        /// attack off; once it is in the file, the file decides, so edits made by hand are kept (D-032).
+        /// </summary>
+        static void FinishContent()
+        {
+            ContentStore.ApplyAll();
             AssetDatabase.SaveAssets();
+            ContentStore.ExportAll();
         }
 
         /// <summary>Fills the hero's data assets and saves the prefab.</summary>
@@ -132,6 +145,8 @@ namespace MMZ5.EditorTools
             BuildTripleRod(v.tripleRod);
             BuildRecoilRod(v.recoilRod);
             EditorUtility.SetDirty(v);
+            // Before the prefab is made, so it starts on the sprite the content file names.
+            ContentStore.ApplyAll();
             var tuning = LoadOrCreate<PlayerTuning>(Out + "SO_Zero_Tuning.asset");
 
             var root = new GameObject("PF_Zero") { layer = GameLayers.Player };

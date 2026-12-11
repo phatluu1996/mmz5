@@ -1,0 +1,1704 @@
+{
+    "clips": [
+        {
+            "name": "SO_Anim_FX_BusterShot_Full",
+            "sheet": "Assets/Art/Sprites/Zero/BusterShot/FX_BusterShot_Bullets.png",
+            "sprites": [
+                "FX_BusterShot_Bullets_13",
+                "FX_BusterShot_Bullets_14",
+                "FX_BusterShot_Bullets_15",
+                "FX_BusterShot_Bullets_16",
+                "FX_BusterShot_Bullets_17",
+                "FX_BusterShot_Bullets_18",
+                "FX_BusterShot_Bullets_19",
+                "FX_BusterShot_Bullets_20"
+            ],
+            "fps": 20.0,
+            "loop": true,
+            "loopStart": 5
+        },
+        {
+            "name": "SO_Anim_FX_BusterShot_Normal",
+            "sheet": "Assets/Art/Sprites/Zero/BusterShot/FX_BusterShot_Bullets.png",
+            "sprites": [
+                "FX_BusterShot_Bullets_0",
+                "FX_BusterShot_Bullets_1",
+                "FX_BusterShot_Bullets_2"
+            ],
+            "fps": 15.0,
+            "loop": true,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_FX_BusterShot_Semi",
+            "sheet": "Assets/Art/Sprites/Zero/BusterShot/FX_BusterShot_Bullets.png",
+            "sprites": [
+                "FX_BusterShot_Bullets_5",
+                "FX_BusterShot_Bullets_6",
+                "FX_BusterShot_Bullets_7",
+                "FX_BusterShot_Bullets_8",
+                "FX_BusterShot_Bullets_9",
+                "FX_BusterShot_Bullets_10",
+                "FX_BusterShot_Bullets_11",
+                "FX_BusterShot_Bullets_12"
+            ],
+            "fps": 20.0,
+            "loop": true,
+            "loopStart": 4
+        },
+        {
+            "name": "SO_Anim_FX_ChargeBuilding",
+            "sheet": "Assets/Art/Sprites/Effects/FX_WeaponCharge.png",
+            "sprites": [
+                "FX_WeaponCharge_0",
+                "FX_WeaponCharge_1",
+                "FX_WeaponCharge_2",
+                "FX_WeaponCharge_3",
+                "FX_WeaponCharge_4",
+                "FX_WeaponCharge_5"
+            ],
+            "fps": 20.0,
+            "loop": true,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_FX_ChargeFull",
+            "sheet": "Assets/Art/Sprites/Effects/FX_WeaponCharge.png",
+            "sprites": [
+                "FX_WeaponCharge_6",
+                "FX_WeaponCharge_7",
+                "FX_WeaponCharge_8",
+                "FX_WeaponCharge_9",
+                "FX_WeaponCharge_10",
+                "FX_WeaponCharge_11"
+            ],
+            "fps": 20.0,
+            "loop": true,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_FX_DashDust",
+            "sheet": "Assets/Art/Sprites/Effects/FX_DashDust.png",
+            "sprites": [
+                "FX_DashDust_0",
+                "FX_DashDust_1",
+                "FX_DashDust_2",
+                "FX_DashDust_3",
+                "FX_DashDust_4",
+                "FX_DashDust_5"
+            ],
+            "fps": 14.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_FX_DashPuff",
+            "sheet": "Assets/Art/Sprites/Effects/FX_DashDust.png",
+            "sprites": [
+                "FX_DashDust_6",
+                "FX_DashDust_7",
+                "FX_DashDust_8",
+                "FX_DashDust_9"
+            ],
+            "fps": 12.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_FX_ZSaberRunSlashBlade",
+            "sheet": "Assets/Art/Sprites/Zero/ZSaber/FX_ZSaber_Slash.png",
+            "sprites": [
+                "FX_ZSaber_Slash_0",
+                "FX_ZSaber_Slash_1",
+                "FX_ZSaber_Slash_2",
+                "FX_ZSaber_Slash_3",
+                "FX_ZSaber_Slash_4",
+                "FX_ZSaber_Slash_5",
+                "FX_ZSaber_Slash_6"
+            ],
+            "fps": 23.33333396911621,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_BusterAir",
+            "sheet": "Assets/Art/Sprites/Zero/BusterShot/SPR_Zero_BusterShot.png",
+            "sprites": [
+                "SPR_Zero_BusterShot_6",
+                "SPR_Zero_BusterShot_7",
+                "SPR_Zero_BusterShot_8",
+                "SPR_Zero_BusterShot_9"
+            ],
+            "fps": 15.0,
+            "loop": true,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_BusterCrouch",
+            "sheet": "Assets/Art/Sprites/Zero/BusterShot/SPR_Zero_BusterShot.png",
+            "sprites": [
+                "SPR_Zero_BusterShot_44",
+                "SPR_Zero_BusterShot_45",
+                "SPR_Zero_BusterShot_46"
+            ],
+            "fps": 15.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_BusterDash",
+            "sheet": "Assets/Art/Sprites/Zero/BusterShot/SPR_Zero_BusterShot.png",
+            "sprites": [
+                "SPR_Zero_BusterShot_23",
+                "SPR_Zero_BusterShot_24",
+                "SPR_Zero_BusterShot_25",
+                "SPR_Zero_BusterShot_26",
+                "SPR_Zero_BusterShot_27"
+            ],
+            "fps": 20.0,
+            "loop": true,
+            "loopStart": 1
+        },
+        {
+            "name": "SO_Anim_Zero_BusterFall",
+            "sheet": "Assets/Art/Sprites/Zero/BusterShot/SPR_Zero_BusterShot.png",
+            "sprites": [
+                "SPR_Zero_BusterShot_28",
+                "SPR_Zero_BusterShot_29",
+                "SPR_Zero_BusterShot_41",
+                "SPR_Zero_BusterShot_6",
+                "SPR_Zero_BusterShot_7",
+                "SPR_Zero_BusterShot_8",
+                "SPR_Zero_BusterShot_9"
+            ],
+            "fps": 15.0,
+            "loop": true,
+            "loopStart": 3
+        },
+        {
+            "name": "SO_Anim_Zero_BusterGun",
+            "sheet": "Assets/Art/Sprites/Zero/BusterShot/SPR_Zero_BusterShot.png",
+            "sprites": [
+                "SPR_Zero_BusterShot_3",
+                "SPR_Zero_BusterShot_4",
+                "SPR_Zero_BusterShot_5"
+            ],
+            "fps": 15.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_BusterLadder",
+            "sheet": "Assets/Art/Sprites/Zero/BusterShot/SPR_Zero_BusterShot.png",
+            "sprites": [
+                "SPR_Zero_BusterShot_34",
+                "SPR_Zero_BusterShot_35",
+                "SPR_Zero_BusterShot_36"
+            ],
+            "fps": 15.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_BusterRise",
+            "sheet": "Assets/Art/Sprites/Zero/BusterShot/SPR_Zero_BusterShot.png",
+            "sprites": [
+                "SPR_Zero_BusterShot_23",
+                "SPR_Zero_BusterShot_24",
+                "SPR_Zero_BusterShot_25",
+                "SPR_Zero_BusterShot_26",
+                "SPR_Zero_BusterShot_27"
+            ],
+            "fps": 18.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_BusterRun",
+            "sheet": "Assets/Art/Sprites/Zero/BusterShot/SPR_Zero_BusterShot.png",
+            "sprites": [
+                "SPR_Zero_BusterShot_41",
+                "SPR_Zero_BusterShot_13",
+                "SPR_Zero_BusterShot_14",
+                "SPR_Zero_BusterShot_15",
+                "SPR_Zero_BusterShot_16",
+                "SPR_Zero_BusterShot_17",
+                "SPR_Zero_BusterShot_18",
+                "SPR_Zero_BusterShot_19",
+                "SPR_Zero_BusterShot_20",
+                "SPR_Zero_BusterShot_21",
+                "SPR_Zero_BusterShot_22"
+            ],
+            "fps": 18.0,
+            "loop": true,
+            "loopStart": 1
+        },
+        {
+            "name": "SO_Anim_Zero_BusterStand",
+            "sheet": "Assets/Art/Sprites/Zero/BusterShot/SPR_Zero_BusterShot.png",
+            "sprites": [
+                "SPR_Zero_BusterShot_0",
+                "SPR_Zero_BusterShot_1",
+                "SPR_Zero_BusterShot_2"
+            ],
+            "fps": 15.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_BusterWall",
+            "sheet": "Assets/Art/Sprites/Zero/BusterShot/SPR_Zero_BusterShot.png",
+            "sprites": [
+                "SPR_Zero_BusterShot_30",
+                "SPR_Zero_BusterShot_31",
+                "SPR_Zero_BusterShot_32",
+                "SPR_Zero_BusterShot_33",
+                "SPR_Zero_BusterShot_47"
+            ],
+            "fps": 15.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_Climb",
+            "sheet": "Assets/Art/Sprites/Zero/Base/SPR_Zero_Base.png",
+            "sprites": [
+                "SPR_Zero_Base_64",
+                "SPR_Zero_Base_65",
+                "SPR_Zero_Base_60",
+                "SPR_Zero_Base_61",
+                "SPR_Zero_Base_62",
+                "SPR_Zero_Base_63"
+            ],
+            "fps": 10.0,
+            "loop": true,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_Crouch",
+            "sheet": "Assets/Art/Sprites/Zero/Base/SPR_Zero_Base.png",
+            "sprites": [
+                "SPR_Zero_Base_35",
+                "SPR_Zero_Base_36",
+                "SPR_Zero_Base_37"
+            ],
+            "fps": 16.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_Dash",
+            "sheet": "Assets/Art/Sprites/Zero/Base/SPR_Zero_Base.png",
+            "sprites": [
+                "SPR_Zero_Base_38",
+                "SPR_Zero_Base_39",
+                "SPR_Zero_Base_40",
+                "SPR_Zero_Base_41",
+                "SPR_Zero_Base_42"
+            ],
+            "fps": 20.0,
+            "loop": true,
+            "loopStart": 1
+        },
+        {
+            "name": "SO_Anim_Zero_DashEnd",
+            "sheet": "Assets/Art/Sprites/Zero/Base/SPR_Zero_Base.png",
+            "sprites": [
+                "SPR_Zero_Base_43",
+                "SPR_Zero_Base_43",
+                "SPR_Zero_Base_44",
+                "SPR_Zero_Base_44"
+            ],
+            "fps": 22.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_Death",
+            "sheet": "Assets/Art/Sprites/Zero/Base/SPR_Zero_Base.png",
+            "sprites": [
+                "SPR_Zero_Base_71",
+                "SPR_Zero_Base_108",
+                "SPR_Zero_Base_109"
+            ],
+            "fps": 12.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_EnterDoor",
+            "sheet": "Assets/Art/Sprites/Zero/Base/SPR_Zero_Base.png",
+            "sprites": [
+                "SPR_Zero_Base_101",
+                "SPR_Zero_Base_102",
+                "SPR_Zero_Base_103",
+                "SPR_Zero_Base_104",
+                "SPR_Zero_Base_105",
+                "SPR_Zero_Base_106",
+                "SPR_Zero_Base_107"
+            ],
+            "fps": 12.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_Fall",
+            "sheet": "Assets/Art/Sprites/Zero/Base/SPR_Zero_Base.png",
+            "sprites": [
+                "SPR_Zero_Base_27",
+                "SPR_Zero_Base_28",
+                "SPR_Zero_Base_29",
+                "SPR_Zero_Base_30",
+                "SPR_Zero_Base_31"
+            ],
+            "fps": 15.0,
+            "loop": true,
+            "loopStart": 2
+        },
+        {
+            "name": "SO_Anim_Zero_Hurt",
+            "sheet": "Assets/Art/Sprites/Zero/Base/SPR_Zero_Base.png",
+            "sprites": [
+                "SPR_Zero_Base_68",
+                "SPR_Zero_Base_69",
+                "SPR_Zero_Base_70"
+            ],
+            "fps": 12.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_Idle",
+            "sheet": "Assets/Art/Sprites/Zero/Base/SPR_Zero_Base.png",
+            "sprites": [
+                "SPR_Zero_Base_0",
+                "SPR_Zero_Base_1",
+                "SPR_Zero_Base_2",
+                "SPR_Zero_Base_3",
+                "SPR_Zero_Base_4",
+                "SPR_Zero_Base_5"
+            ],
+            "fps": 8.0,
+            "loop": true,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_Jump",
+            "sheet": "Assets/Art/Sprites/Zero/Base/SPR_Zero_Base.png",
+            "sprites": [
+                "SPR_Zero_Base_22",
+                "SPR_Zero_Base_23",
+                "SPR_Zero_Base_24",
+                "SPR_Zero_Base_25",
+                "SPR_Zero_Base_26"
+            ],
+            "fps": 18.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_LadderEnter",
+            "sheet": "Assets/Art/Sprites/Zero/Base/SPR_Zero_Base.png",
+            "sprites": [
+                "SPR_Zero_Base_11",
+                "SPR_Zero_Base_66",
+                "SPR_Zero_Base_64"
+            ],
+            "fps": 12.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_LadderExit",
+            "sheet": "Assets/Art/Sprites/Zero/Base/SPR_Zero_Base.png",
+            "sprites": [
+                "SPR_Zero_Base_67",
+                "SPR_Zero_Base_66",
+                "SPR_Zero_Base_11",
+                "SPR_Zero_Base_0"
+            ],
+            "fps": 14.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_Land",
+            "sheet": "Assets/Art/Sprites/Zero/Base/SPR_Zero_Base.png",
+            "sprites": [
+                "SPR_Zero_Base_32",
+                "SPR_Zero_Base_33",
+                "SPR_Zero_Base_34"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_LowHealthIdle",
+            "sheet": "Assets/Art/Sprites/Zero/Base/SPR_Zero_Base.png",
+            "sprites": [
+                "SPR_Zero_Base_6",
+                "SPR_Zero_Base_7",
+                "SPR_Zero_Base_8",
+                "SPR_Zero_Base_9",
+                "SPR_Zero_Base_8",
+                "SPR_Zero_Base_7"
+            ],
+            "fps": 14.0,
+            "loop": true,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_RecoilRod_AirCharged",
+            "sheet": "Assets/Art/Sprites/Zero/RecoilRod/SPR_Zero_RecoilRod.png",
+            "sprites": [
+                "SPR_Zero_RecoilRod_100",
+                "SPR_Zero_RecoilRod_101",
+                "SPR_Zero_RecoilRod_102",
+                "SPR_Zero_RecoilRod_103",
+                "SPR_Zero_RecoilRod_104",
+                "SPR_Zero_RecoilRod_105",
+                "SPR_Zero_RecoilRod_106",
+                "SPR_Zero_RecoilRod_107"
+            ],
+            "fps": 18.461538314819337,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_RecoilRod_AirChargedDown",
+            "sheet": "Assets/Art/Sprites/Zero/RecoilRod/SPR_Zero_RecoilRod.png",
+            "sprites": [
+                "SPR_Zero_RecoilRod_60",
+                "SPR_Zero_RecoilRod_61",
+                "SPR_Zero_RecoilRod_62",
+                "SPR_Zero_RecoilRod_63",
+                "SPR_Zero_RecoilRod_64",
+                "SPR_Zero_RecoilRod_65",
+                "SPR_Zero_RecoilRod_66",
+                "SPR_Zero_RecoilRod_67",
+                "SPR_Zero_RecoilRod_68"
+            ],
+            "fps": 19.285715103149415,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_RecoilRod_AirChargedUp",
+            "sheet": "Assets/Art/Sprites/Zero/RecoilRod/SPR_Zero_RecoilRod.png",
+            "sprites": [
+                "SPR_Zero_RecoilRod_108",
+                "SPR_Zero_RecoilRod_109",
+                "SPR_Zero_RecoilRod_110",
+                "SPR_Zero_RecoilRod_111",
+                "SPR_Zero_RecoilRod_112",
+                "SPR_Zero_RecoilRod_113",
+                "SPR_Zero_RecoilRod_114",
+                "SPR_Zero_RecoilRod_115",
+                "SPR_Zero_RecoilRod_116",
+                "SPR_Zero_RecoilRod_117"
+            ],
+            "fps": 21.428571701049806,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_RecoilRod_AirDownForward",
+            "sheet": "Assets/Art/Sprites/Zero/RecoilRod/SPR_Zero_RecoilRod.png",
+            "sprites": [
+                "SPR_Zero_RecoilRod_93",
+                "SPR_Zero_RecoilRod_94",
+                "SPR_Zero_RecoilRod_95",
+                "SPR_Zero_RecoilRod_96",
+                "SPR_Zero_RecoilRod_97",
+                "SPR_Zero_RecoilRod_98",
+                "SPR_Zero_RecoilRod_99"
+            ],
+            "fps": 23.33333396911621,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_RecoilRod_AirForward",
+            "sheet": "Assets/Art/Sprites/Zero/RecoilRod/SPR_Zero_RecoilRod.png",
+            "sprites": [
+                "SPR_Zero_RecoilRod_79",
+                "SPR_Zero_RecoilRod_80",
+                "SPR_Zero_RecoilRod_81",
+                "SPR_Zero_RecoilRod_82",
+                "SPR_Zero_RecoilRod_83",
+                "SPR_Zero_RecoilRod_84",
+                "SPR_Zero_RecoilRod_85"
+            ],
+            "fps": 23.33333396911621,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_RecoilRod_AirUpForward",
+            "sheet": "Assets/Art/Sprites/Zero/RecoilRod/SPR_Zero_RecoilRod.png",
+            "sprites": [
+                "SPR_Zero_RecoilRod_86",
+                "SPR_Zero_RecoilRod_87",
+                "SPR_Zero_RecoilRod_88",
+                "SPR_Zero_RecoilRod_89",
+                "SPR_Zero_RecoilRod_90",
+                "SPR_Zero_RecoilRod_91",
+                "SPR_Zero_RecoilRod_92"
+            ],
+            "fps": 23.33333396911621,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_RecoilRod_Charged",
+            "sheet": "Assets/Art/Sprites/Zero/RecoilRod/SPR_Zero_RecoilRod.png",
+            "sprites": [
+                "SPR_Zero_RecoilRod_41",
+                "SPR_Zero_RecoilRod_42",
+                "SPR_Zero_RecoilRod_43",
+                "SPR_Zero_RecoilRod_44",
+                "SPR_Zero_RecoilRod_45",
+                "SPR_Zero_RecoilRod_46",
+                "SPR_Zero_RecoilRod_47",
+                "SPR_Zero_RecoilRod_48",
+                "SPR_Zero_RecoilRod_49",
+                "SPR_Zero_RecoilRod_50"
+            ],
+            "fps": 21.428571701049806,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_RecoilRod_ChargedDown",
+            "sheet": "Assets/Art/Sprites/Zero/RecoilRod/SPR_Zero_RecoilRod.png",
+            "sprites": [
+                "SPR_Zero_RecoilRod_69",
+                "SPR_Zero_RecoilRod_70",
+                "SPR_Zero_RecoilRod_71",
+                "SPR_Zero_RecoilRod_72",
+                "SPR_Zero_RecoilRod_73",
+                "SPR_Zero_RecoilRod_74",
+                "SPR_Zero_RecoilRod_75",
+                "SPR_Zero_RecoilRod_76",
+                "SPR_Zero_RecoilRod_77",
+                "SPR_Zero_RecoilRod_78"
+            ],
+            "fps": 21.428571701049806,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_RecoilRod_ChargedUp",
+            "sheet": "Assets/Art/Sprites/Zero/RecoilRod/SPR_Zero_RecoilRod.png",
+            "sprites": [
+                "SPR_Zero_RecoilRod_51",
+                "SPR_Zero_RecoilRod_52",
+                "SPR_Zero_RecoilRod_53",
+                "SPR_Zero_RecoilRod_54",
+                "SPR_Zero_RecoilRod_55",
+                "SPR_Zero_RecoilRod_56",
+                "SPR_Zero_RecoilRod_57",
+                "SPR_Zero_RecoilRod_58",
+                "SPR_Zero_RecoilRod_59"
+            ],
+            "fps": 19.285715103149415,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_RecoilRod_DownForward1",
+            "sheet": "Assets/Art/Sprites/Zero/RecoilRod/SPR_Zero_RecoilRod.png",
+            "sprites": [
+                "SPR_Zero_RecoilRod_21",
+                "SPR_Zero_RecoilRod_22",
+                "SPR_Zero_RecoilRod_23",
+                "SPR_Zero_RecoilRod_24",
+                "SPR_Zero_RecoilRod_25",
+                "SPR_Zero_RecoilRod_26",
+                "SPR_Zero_RecoilRod_27"
+            ],
+            "fps": 23.33333396911621,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_RecoilRod_DownForward2",
+            "sheet": "Assets/Art/Sprites/Zero/RecoilRod/SPR_Zero_RecoilRod.png",
+            "sprites": [
+                "SPR_Zero_RecoilRod_15",
+                "SPR_Zero_RecoilRod_16",
+                "SPR_Zero_RecoilRod_17",
+                "SPR_Zero_RecoilRod_18",
+                "SPR_Zero_RecoilRod_19",
+                "SPR_Zero_RecoilRod_20"
+            ],
+            "fps": 22.5,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_RecoilRod_Forward1",
+            "sheet": "Assets/Art/Sprites/Zero/RecoilRod/SPR_Zero_RecoilRod.png",
+            "sprites": [
+                "SPR_Zero_RecoilRod_0",
+                "SPR_Zero_RecoilRod_1",
+                "SPR_Zero_RecoilRod_2",
+                "SPR_Zero_RecoilRod_3",
+                "SPR_Zero_RecoilRod_4",
+                "SPR_Zero_RecoilRod_5",
+                "SPR_Zero_RecoilRod_6"
+            ],
+            "fps": 23.33333396911621,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_RecoilRod_Forward2",
+            "sheet": "Assets/Art/Sprites/Zero/RecoilRod/SPR_Zero_RecoilRod.png",
+            "sprites": [
+                "SPR_Zero_RecoilRod_7",
+                "SPR_Zero_RecoilRod_8",
+                "SPR_Zero_RecoilRod_9",
+                "SPR_Zero_RecoilRod_10",
+                "SPR_Zero_RecoilRod_11",
+                "SPR_Zero_RecoilRod_12",
+                "SPR_Zero_RecoilRod_13",
+                "SPR_Zero_RecoilRod_14"
+            ],
+            "fps": 24.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_RecoilRod_Ladder",
+            "sheet": "Assets/Art/Sprites/Zero/RecoilRod/SPR_Zero_RecoilRod.png",
+            "sprites": [
+                "SPR_Zero_RecoilRod_133",
+                "SPR_Zero_RecoilRod_134",
+                "SPR_Zero_RecoilRod_135",
+                "SPR_Zero_RecoilRod_136",
+                "SPR_Zero_RecoilRod_137",
+                "SPR_Zero_RecoilRod_138"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_RecoilRod_LadderCharged",
+            "sheet": "Assets/Art/Sprites/Zero/RecoilRod/SPR_Zero_RecoilRod.png",
+            "sprites": [
+                "SPR_Zero_RecoilRod_139",
+                "SPR_Zero_RecoilRod_140",
+                "SPR_Zero_RecoilRod_141",
+                "SPR_Zero_RecoilRod_142",
+                "SPR_Zero_RecoilRod_143",
+                "SPR_Zero_RecoilRod_144",
+                "SPR_Zero_RecoilRod_145",
+                "SPR_Zero_RecoilRod_146",
+                "SPR_Zero_RecoilRod_147"
+            ],
+            "fps": 19.285715103149415,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_RecoilRod_UpForward1",
+            "sheet": "Assets/Art/Sprites/Zero/RecoilRod/SPR_Zero_RecoilRod.png",
+            "sprites": [
+                "SPR_Zero_RecoilRod_28",
+                "SPR_Zero_RecoilRod_29",
+                "SPR_Zero_RecoilRod_30",
+                "SPR_Zero_RecoilRod_31",
+                "SPR_Zero_RecoilRod_32",
+                "SPR_Zero_RecoilRod_33",
+                "SPR_Zero_RecoilRod_34",
+                "SPR_Zero_RecoilRod_35"
+            ],
+            "fps": 26.66666603088379,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_RecoilRod_UpForward2",
+            "sheet": "Assets/Art/Sprites/Zero/RecoilRod/SPR_Zero_RecoilRod.png",
+            "sprites": [
+                "SPR_Zero_RecoilRod_36",
+                "SPR_Zero_RecoilRod_37",
+                "SPR_Zero_RecoilRod_38",
+                "SPR_Zero_RecoilRod_39",
+                "SPR_Zero_RecoilRod_40"
+            ],
+            "fps": 15.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_RecoilRod_Wall",
+            "sheet": "Assets/Art/Sprites/Zero/RecoilRod/SPR_Zero_RecoilRod.png",
+            "sprites": [
+                "SPR_Zero_RecoilRod_118",
+                "SPR_Zero_RecoilRod_119",
+                "SPR_Zero_RecoilRod_120",
+                "SPR_Zero_RecoilRod_121",
+                "SPR_Zero_RecoilRod_122",
+                "SPR_Zero_RecoilRod_123"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_RecoilRod_WallCharged",
+            "sheet": "Assets/Art/Sprites/Zero/RecoilRod/SPR_Zero_RecoilRod.png",
+            "sprites": [
+                "SPR_Zero_RecoilRod_124",
+                "SPR_Zero_RecoilRod_125",
+                "SPR_Zero_RecoilRod_126",
+                "SPR_Zero_RecoilRod_127",
+                "SPR_Zero_RecoilRod_128",
+                "SPR_Zero_RecoilRod_129",
+                "SPR_Zero_RecoilRod_130",
+                "SPR_Zero_RecoilRod_131",
+                "SPR_Zero_RecoilRod_132"
+            ],
+            "fps": 19.285715103149415,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_Run",
+            "sheet": "Assets/Art/Sprites/Zero/Base/SPR_Zero_Base.png",
+            "sprites": [
+                "SPR_Zero_Base_11",
+                "SPR_Zero_Base_12",
+                "SPR_Zero_Base_13",
+                "SPR_Zero_Base_14",
+                "SPR_Zero_Base_15",
+                "SPR_Zero_Base_16",
+                "SPR_Zero_Base_17",
+                "SPR_Zero_Base_18",
+                "SPR_Zero_Base_19",
+                "SPR_Zero_Base_20",
+                "SPR_Zero_Base_21"
+            ],
+            "fps": 18.0,
+            "loop": true,
+            "loopStart": 1
+        },
+        {
+            "name": "SO_Anim_Zero_Teleport",
+            "sheet": "Assets/Art/Sprites/Zero/Base/SPR_Zero_Base.png",
+            "sprites": [
+                "SPR_Zero_Base_81",
+                "SPR_Zero_Base_82",
+                "SPR_Zero_Base_83",
+                "SPR_Zero_Base_84",
+                "SPR_Zero_Base_85",
+                "SPR_Zero_Base_86",
+                "SPR_Zero_Base_87",
+                "SPR_Zero_Base_88",
+                "SPR_Zero_Base_89",
+                "SPR_Zero_Base_90",
+                "SPR_Zero_Base_91",
+                "SPR_Zero_Base_92",
+                "SPR_Zero_Base_93",
+                "SPR_Zero_Base_94",
+                "SPR_Zero_Base_95",
+                "SPR_Zero_Base_96",
+                "SPR_Zero_Base_97",
+                "SPR_Zero_Base_98",
+                "SPR_Zero_Base_99",
+                "SPR_Zero_Base_100"
+            ],
+            "fps": 24.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_TripleRod_AirDown",
+            "sheet": "Assets/Art/Sprites/Zero/TripleRod/SPR_Zero_TripleRod_01.png",
+            "sprites": [
+                "SPR_Zero_TripleRod_01_80",
+                "SPR_Zero_TripleRod_01_81",
+                "SPR_Zero_TripleRod_01_82",
+                "SPR_Zero_TripleRod_01_83",
+                "SPR_Zero_TripleRod_01_84",
+                "SPR_Zero_TripleRod_01_85",
+                "SPR_Zero_TripleRod_01_86",
+                "SPR_Zero_TripleRod_01_87",
+                "SPR_Zero_TripleRod_01_88",
+                "SPR_Zero_TripleRod_01_89",
+                "SPR_Zero_TripleRod_01_90"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_TripleRod_AirDownForward",
+            "sheet": "Assets/Art/Sprites/Zero/TripleRod/SPR_Zero_TripleRod_01.png",
+            "sprites": [
+                "SPR_Zero_TripleRod_01_91",
+                "SPR_Zero_TripleRod_01_92",
+                "SPR_Zero_TripleRod_01_93",
+                "SPR_Zero_TripleRod_01_94",
+                "SPR_Zero_TripleRod_01_95",
+                "SPR_Zero_TripleRod_01_96",
+                "SPR_Zero_TripleRod_01_97",
+                "SPR_Zero_TripleRod_01_98",
+                "SPR_Zero_TripleRod_01_99",
+                "SPR_Zero_TripleRod_01_100"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_TripleRod_AirForward",
+            "sheet": "Assets/Art/Sprites/Zero/TripleRod/SPR_Zero_TripleRod_01.png",
+            "sprites": [
+                "SPR_Zero_TripleRod_01_101",
+                "SPR_Zero_TripleRod_01_102",
+                "SPR_Zero_TripleRod_01_103",
+                "SPR_Zero_TripleRod_01_104",
+                "SPR_Zero_TripleRod_01_105",
+                "SPR_Zero_TripleRod_01_106",
+                "SPR_Zero_TripleRod_01_107"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_TripleRod_AirSpin",
+            "sheet": "Assets/Art/Sprites/Zero/TripleRod/SPR_Zero_TripleRod_01.png",
+            "sprites": [
+                "SPR_Zero_TripleRod_01_144",
+                "SPR_Zero_TripleRod_01_145",
+                "SPR_Zero_TripleRod_01_146",
+                "SPR_Zero_TripleRod_01_147",
+                "SPR_Zero_TripleRod_01_148",
+                "SPR_Zero_TripleRod_01_149"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_TripleRod_AirUp",
+            "sheet": "Assets/Art/Sprites/Zero/TripleRod/SPR_Zero_TripleRod_01.png",
+            "sprites": [
+                "SPR_Zero_TripleRod_01_115",
+                "SPR_Zero_TripleRod_01_116",
+                "SPR_Zero_TripleRod_01_117",
+                "SPR_Zero_TripleRod_01_118",
+                "SPR_Zero_TripleRod_01_119",
+                "SPR_Zero_TripleRod_01_120",
+                "SPR_Zero_TripleRod_01_121"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_TripleRod_AirUpForward",
+            "sheet": "Assets/Art/Sprites/Zero/TripleRod/SPR_Zero_TripleRod_01.png",
+            "sprites": [
+                "SPR_Zero_TripleRod_01_108",
+                "SPR_Zero_TripleRod_01_109",
+                "SPR_Zero_TripleRod_01_110",
+                "SPR_Zero_TripleRod_01_111",
+                "SPR_Zero_TripleRod_01_112",
+                "SPR_Zero_TripleRod_01_113",
+                "SPR_Zero_TripleRod_01_114"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_TripleRod_DownForward1",
+            "sheet": "Assets/Art/Sprites/Zero/TripleRod/SPR_Zero_TripleRod_01.png",
+            "sprites": [
+                "SPR_Zero_TripleRod_01_0",
+                "SPR_Zero_TripleRod_01_1",
+                "SPR_Zero_TripleRod_01_2",
+                "SPR_Zero_TripleRod_01_3",
+                "SPR_Zero_TripleRod_01_4",
+                "SPR_Zero_TripleRod_01_5",
+                "SPR_Zero_TripleRod_01_6",
+                "SPR_Zero_TripleRod_01_7",
+                "SPR_Zero_TripleRod_01_8",
+                "SPR_Zero_TripleRod_01_9"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_TripleRod_DownForward2",
+            "sheet": "Assets/Art/Sprites/Zero/TripleRod/SPR_Zero_TripleRod_01.png",
+            "sprites": [
+                "SPR_Zero_TripleRod_01_10",
+                "SPR_Zero_TripleRod_01_11",
+                "SPR_Zero_TripleRod_01_12",
+                "SPR_Zero_TripleRod_01_13",
+                "SPR_Zero_TripleRod_01_14"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_TripleRod_DownForward3",
+            "sheet": "Assets/Art/Sprites/Zero/TripleRod/SPR_Zero_TripleRod_01.png",
+            "sprites": [
+                "SPR_Zero_TripleRod_01_15",
+                "SPR_Zero_TripleRod_01_16",
+                "SPR_Zero_TripleRod_01_17",
+                "SPR_Zero_TripleRod_01_18",
+                "SPR_Zero_TripleRod_01_19",
+                "SPR_Zero_TripleRod_01_20"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_TripleRod_Forward1",
+            "sheet": "Assets/Art/Sprites/Zero/TripleRod/SPR_Zero_TripleRod_01.png",
+            "sprites": [
+                "SPR_Zero_TripleRod_01_21",
+                "SPR_Zero_TripleRod_01_22",
+                "SPR_Zero_TripleRod_01_23",
+                "SPR_Zero_TripleRod_01_24",
+                "SPR_Zero_TripleRod_01_25",
+                "SPR_Zero_TripleRod_01_26",
+                "SPR_Zero_TripleRod_01_27",
+                "SPR_Zero_TripleRod_01_28"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_TripleRod_Forward2",
+            "sheet": "Assets/Art/Sprites/Zero/TripleRod/SPR_Zero_TripleRod_01.png",
+            "sprites": [
+                "SPR_Zero_TripleRod_01_29",
+                "SPR_Zero_TripleRod_01_30",
+                "SPR_Zero_TripleRod_01_31",
+                "SPR_Zero_TripleRod_01_32",
+                "SPR_Zero_TripleRod_01_33"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_TripleRod_Forward3",
+            "sheet": "Assets/Art/Sprites/Zero/TripleRod/SPR_Zero_TripleRod_01.png",
+            "sprites": [
+                "SPR_Zero_TripleRod_01_34",
+                "SPR_Zero_TripleRod_01_35",
+                "SPR_Zero_TripleRod_01_36",
+                "SPR_Zero_TripleRod_01_37",
+                "SPR_Zero_TripleRod_01_38",
+                "SPR_Zero_TripleRod_01_39"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_TripleRod_Ladder",
+            "sheet": "Assets/Art/Sprites/Zero/TripleRod/SPR_Zero_TripleRod_01.png",
+            "sprites": [
+                "SPR_Zero_TripleRod_01_130",
+                "SPR_Zero_TripleRod_01_131",
+                "SPR_Zero_TripleRod_01_132",
+                "SPR_Zero_TripleRod_01_133",
+                "SPR_Zero_TripleRod_01_134",
+                "SPR_Zero_TripleRod_01_135",
+                "SPR_Zero_TripleRod_01_136",
+                "SPR_Zero_TripleRod_01_137"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_TripleRod_LadderSpin",
+            "sheet": "Assets/Art/Sprites/Zero/TripleRod/SPR_Zero_TripleRod_01.png",
+            "sprites": [
+                "SPR_Zero_TripleRod_01_156",
+                "SPR_Zero_TripleRod_01_157",
+                "SPR_Zero_TripleRod_01_158",
+                "SPR_Zero_TripleRod_01_159",
+                "SPR_Zero_TripleRod_01_160",
+                "SPR_Zero_TripleRod_01_161"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_TripleRod_Spin",
+            "sheet": "Assets/Art/Sprites/Zero/TripleRod/SPR_Zero_TripleRod_01.png",
+            "sprites": [
+                "SPR_Zero_TripleRod_01_138",
+                "SPR_Zero_TripleRod_01_139",
+                "SPR_Zero_TripleRod_01_140",
+                "SPR_Zero_TripleRod_01_141",
+                "SPR_Zero_TripleRod_01_142",
+                "SPR_Zero_TripleRod_01_143"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_TripleRod_Up1",
+            "sheet": "Assets/Art/Sprites/Zero/TripleRod/SPR_Zero_TripleRod_01.png",
+            "sprites": [
+                "SPR_Zero_TripleRod_01_61",
+                "SPR_Zero_TripleRod_01_62",
+                "SPR_Zero_TripleRod_01_63",
+                "SPR_Zero_TripleRod_01_64",
+                "SPR_Zero_TripleRod_01_65",
+                "SPR_Zero_TripleRod_01_66",
+                "SPR_Zero_TripleRod_01_67",
+                "SPR_Zero_TripleRod_01_68",
+                "SPR_Zero_TripleRod_01_162",
+                "SPR_Zero_TripleRod_01_163"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_TripleRod_Up2",
+            "sheet": "Assets/Art/Sprites/Zero/TripleRod/SPR_Zero_TripleRod_01.png",
+            "sprites": [
+                "SPR_Zero_TripleRod_01_69",
+                "SPR_Zero_TripleRod_01_70",
+                "SPR_Zero_TripleRod_01_71",
+                "SPR_Zero_TripleRod_01_72",
+                "SPR_Zero_TripleRod_01_73"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_TripleRod_Up3",
+            "sheet": "Assets/Art/Sprites/Zero/TripleRod/SPR_Zero_TripleRod_01.png",
+            "sprites": [
+                "SPR_Zero_TripleRod_01_74",
+                "SPR_Zero_TripleRod_01_75",
+                "SPR_Zero_TripleRod_01_76",
+                "SPR_Zero_TripleRod_01_77",
+                "SPR_Zero_TripleRod_01_78",
+                "SPR_Zero_TripleRod_01_79"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_TripleRod_UpForward1",
+            "sheet": "Assets/Art/Sprites/Zero/TripleRod/SPR_Zero_TripleRod_01.png",
+            "sprites": [
+                "SPR_Zero_TripleRod_01_40",
+                "SPR_Zero_TripleRod_01_41",
+                "SPR_Zero_TripleRod_01_42",
+                "SPR_Zero_TripleRod_01_43",
+                "SPR_Zero_TripleRod_01_44",
+                "SPR_Zero_TripleRod_01_45",
+                "SPR_Zero_TripleRod_01_46",
+                "SPR_Zero_TripleRod_01_47",
+                "SPR_Zero_TripleRod_01_48",
+                "SPR_Zero_TripleRod_01_49"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_TripleRod_UpForward2",
+            "sheet": "Assets/Art/Sprites/Zero/TripleRod/SPR_Zero_TripleRod_01.png",
+            "sprites": [
+                "SPR_Zero_TripleRod_01_50",
+                "SPR_Zero_TripleRod_01_51",
+                "SPR_Zero_TripleRod_01_52",
+                "SPR_Zero_TripleRod_01_53",
+                "SPR_Zero_TripleRod_01_54"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_TripleRod_UpForward3",
+            "sheet": "Assets/Art/Sprites/Zero/TripleRod/SPR_Zero_TripleRod_01.png",
+            "sprites": [
+                "SPR_Zero_TripleRod_01_55",
+                "SPR_Zero_TripleRod_01_56",
+                "SPR_Zero_TripleRod_01_57",
+                "SPR_Zero_TripleRod_01_58",
+                "SPR_Zero_TripleRod_01_59",
+                "SPR_Zero_TripleRod_01_60"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_TripleRod_Wall",
+            "sheet": "Assets/Art/Sprites/Zero/TripleRod/SPR_Zero_TripleRod_01.png",
+            "sprites": [
+                "SPR_Zero_TripleRod_01_122",
+                "SPR_Zero_TripleRod_01_123",
+                "SPR_Zero_TripleRod_01_124",
+                "SPR_Zero_TripleRod_01_125",
+                "SPR_Zero_TripleRod_01_126",
+                "SPR_Zero_TripleRod_01_127",
+                "SPR_Zero_TripleRod_01_128",
+                "SPR_Zero_TripleRod_01_129"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_TripleRod_WallSpin",
+            "sheet": "Assets/Art/Sprites/Zero/TripleRod/SPR_Zero_TripleRod_01.png",
+            "sprites": [
+                "SPR_Zero_TripleRod_01_150",
+                "SPR_Zero_TripleRod_01_151",
+                "SPR_Zero_TripleRod_01_152",
+                "SPR_Zero_TripleRod_01_153",
+                "SPR_Zero_TripleRod_01_154",
+                "SPR_Zero_TripleRod_01_155"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_WallDashJump",
+            "sheet": "Assets/Art/Sprites/Zero/Base/SPR_Zero_Base.png",
+            "sprites": [
+                "SPR_Zero_Base_55",
+                "SPR_Zero_Base_56",
+                "SPR_Zero_Base_57",
+                "SPR_Zero_Base_58"
+            ],
+            "fps": 15.0,
+            "loop": true,
+            "loopStart": 1
+        },
+        {
+            "name": "SO_Anim_Zero_WallJump",
+            "sheet": "Assets/Art/Sprites/Zero/Base/SPR_Zero_Base.png",
+            "sprites": [
+                "SPR_Zero_Base_51",
+                "SPR_Zero_Base_52",
+                "SPR_Zero_Base_52",
+                "SPR_Zero_Base_53"
+            ],
+            "fps": 18.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_WallSlide",
+            "sheet": "Assets/Art/Sprites/Zero/Base/SPR_Zero_Base.png",
+            "sprites": [
+                "SPR_Zero_Base_45",
+                "SPR_Zero_Base_46",
+                "SPR_Zero_Base_47",
+                "SPR_Zero_Base_48",
+                "SPR_Zero_Base_49",
+                "SPR_Zero_Base_50"
+            ],
+            "fps": 15.0,
+            "loop": true,
+            "loopStart": 2
+        },
+        {
+            "name": "SO_Anim_Zero_WallTurn",
+            "sheet": "Assets/Art/Sprites/Zero/Base/SPR_Zero_Base.png",
+            "sprites": [
+                "SPR_Zero_Base_54"
+            ],
+            "fps": 15.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_ZSaberAirSlash",
+            "sheet": "Assets/Art/Sprites/Zero/ZSaber/SPR_Zero_ZSaber_01.png",
+            "sprites": [
+                "SPR_Zero_ZSaber_01_28",
+                "SPR_Zero_ZSaber_01_29",
+                "SPR_Zero_ZSaber_01_30",
+                "SPR_Zero_ZSaber_01_31",
+                "SPR_Zero_ZSaber_01_32",
+                "SPR_Zero_ZSaber_01_33",
+                "SPR_Zero_ZSaber_01_34",
+                "SPR_Zero_ZSaber_01_35"
+            ],
+            "fps": 24.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_ZSaberCharged",
+            "sheet": "Assets/Art/Sprites/Zero/ZSaber/SPR_Zero_ZSaber_Charge.png",
+            "sprites": [
+                "SPR_Zero_ZSaber_Charge_0",
+                "SPR_Zero_ZSaber_Charge_1",
+                "SPR_Zero_ZSaber_Charge_2",
+                "SPR_Zero_ZSaber_Charge_3",
+                "SPR_Zero_ZSaber_Charge_4",
+                "SPR_Zero_ZSaber_Charge_5",
+                "SPR_Zero_ZSaber_Charge_6",
+                "SPR_Zero_ZSaber_Charge_7",
+                "SPR_Zero_ZSaber_Charge_8",
+                "SPR_Zero_ZSaber_Charge_9",
+                "SPR_Zero_ZSaber_Charge_10"
+            ],
+            "fps": 25.384614944458009,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_ZSaberChargedAir",
+            "sheet": "Assets/Art/Sprites/Zero/ZSaber/SPR_Zero_ZSaber_Charge.png",
+            "sprites": [
+                "SPR_Zero_ZSaber_Charge_11",
+                "SPR_Zero_ZSaber_Charge_12",
+                "SPR_Zero_ZSaber_Charge_13",
+                "SPR_Zero_ZSaber_Charge_14",
+                "SPR_Zero_ZSaber_Charge_15",
+                "SPR_Zero_ZSaber_Charge_16",
+                "SPR_Zero_ZSaber_Charge_17"
+            ],
+            "fps": 23.33333396911621,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_ZSaberChargedCrouch",
+            "sheet": "Assets/Art/Sprites/Zero/ZSaber/SPR_Zero_ZSaber_Charge.png",
+            "sprites": [
+                "SPR_Zero_ZSaber_Charge_69",
+                "SPR_Zero_ZSaber_Charge_70",
+                "SPR_Zero_ZSaber_Charge_71",
+                "SPR_Zero_ZSaber_Charge_72",
+                "SPR_Zero_ZSaber_Charge_73",
+                "SPR_Zero_ZSaber_Charge_74",
+                "SPR_Zero_ZSaber_Charge_75",
+                "SPR_Zero_ZSaber_Charge_76",
+                "SPR_Zero_ZSaber_Charge_77",
+                "SPR_Zero_ZSaber_Charge_78",
+                "SPR_Zero_ZSaber_Charge_79"
+            ],
+            "fps": 25.384614944458009,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_ZSaberChargedLadder",
+            "sheet": "Assets/Art/Sprites/Zero/ZSaber/SPR_Zero_ZSaber_Charge.png",
+            "sprites": [
+                "SPR_Zero_ZSaber_Charge_51",
+                "SPR_Zero_ZSaber_Charge_52",
+                "SPR_Zero_ZSaber_Charge_53",
+                "SPR_Zero_ZSaber_Charge_54",
+                "SPR_Zero_ZSaber_Charge_55",
+                "SPR_Zero_ZSaber_Charge_56",
+                "SPR_Zero_ZSaber_Charge_57",
+                "SPR_Zero_ZSaber_Charge_58"
+            ],
+            "fps": 17.14285659790039,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_ZSaberChargedWall",
+            "sheet": "Assets/Art/Sprites/Zero/ZSaber/SPR_Zero_ZSaber_Charge.png",
+            "sprites": [
+                "SPR_Zero_ZSaber_Charge_18",
+                "SPR_Zero_ZSaber_Charge_19",
+                "SPR_Zero_ZSaber_Charge_20",
+                "SPR_Zero_ZSaber_Charge_21",
+                "SPR_Zero_ZSaber_Charge_22",
+                "SPR_Zero_ZSaber_Charge_23",
+                "SPR_Zero_ZSaber_Charge_24",
+                "SPR_Zero_ZSaber_Charge_25",
+                "SPR_Zero_ZSaber_Charge_26"
+            ],
+            "fps": 19.285715103149415,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_ZSaberCrouchSlash",
+            "sheet": "Assets/Art/Sprites/Zero/ZSaber/SPR_Zero_ZSaber_01.png",
+            "sprites": [
+                "SPR_Zero_ZSaber_01_61",
+                "SPR_Zero_ZSaber_01_62",
+                "SPR_Zero_ZSaber_01_63",
+                "SPR_Zero_ZSaber_01_64",
+                "SPR_Zero_ZSaber_01_65",
+                "SPR_Zero_ZSaber_01_66",
+                "SPR_Zero_ZSaber_01_67",
+                "SPR_Zero_ZSaber_01_68"
+            ],
+            "fps": 24.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_ZSaberDashSlash",
+            "sheet": "Assets/Art/Sprites/Zero/ZSaber/SPR_Zero_ZSaber_01.png",
+            "sprites": [
+                "SPR_Zero_ZSaber_01_36",
+                "SPR_Zero_ZSaber_01_37",
+                "SPR_Zero_ZSaber_01_38",
+                "SPR_Zero_ZSaber_01_39",
+                "SPR_Zero_ZSaber_01_40",
+                "SPR_Zero_ZSaber_01_41",
+                "SPR_Zero_ZSaber_01_42",
+                "SPR_Zero_ZSaber_01_43"
+            ],
+            "fps": 24.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_ZSaberLadderSlash",
+            "sheet": "Assets/Art/Sprites/Zero/ZSaber/SPR_Zero_ZSaber_01.png",
+            "sprites": [
+                "SPR_Zero_ZSaber_01_54",
+                "SPR_Zero_ZSaber_01_55",
+                "SPR_Zero_ZSaber_01_56",
+                "SPR_Zero_ZSaber_01_57",
+                "SPR_Zero_ZSaber_01_58",
+                "SPR_Zero_ZSaber_01_59",
+                "SPR_Zero_ZSaber_01_60"
+            ],
+            "fps": 17.5,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_ZSaberRunSlash",
+            "sheet": "Assets/Art/Sprites/Zero/ZSaber/SPR_Zero_ZSaber_02.png",
+            "sprites": [
+                "SPR_Zero_ZSaber_02_0",
+                "SPR_Zero_ZSaber_02_1",
+                "SPR_Zero_ZSaber_02_2",
+                "SPR_Zero_ZSaber_02_3",
+                "SPR_Zero_ZSaber_02_4",
+                "SPR_Zero_ZSaber_02_5",
+                "SPR_Zero_ZSaber_02_6",
+                "SPR_Zero_ZSaber_02_7",
+                "SPR_Zero_ZSaber_02_8",
+                "SPR_Zero_ZSaber_02_9",
+                "SPR_Zero_ZSaber_02_10"
+            ],
+            "fps": 18.0,
+            "loop": true,
+            "loopStart": 1
+        },
+        {
+            "name": "SO_Anim_Zero_ZSaberSlash1",
+            "sheet": "Assets/Art/Sprites/Zero/ZSaber/SPR_Zero_ZSaber_01.png",
+            "sprites": [
+                "SPR_Zero_ZSaber_01_0",
+                "SPR_Zero_ZSaber_01_1",
+                "SPR_Zero_ZSaber_01_2",
+                "SPR_Zero_ZSaber_01_3",
+                "SPR_Zero_ZSaber_01_4",
+                "SPR_Zero_ZSaber_01_5",
+                "SPR_Zero_ZSaber_01_6",
+                "SPR_Zero_ZSaber_01_7"
+            ],
+            "fps": 24.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_ZSaberSlash2",
+            "sheet": "Assets/Art/Sprites/Zero/ZSaber/SPR_Zero_ZSaber_01.png",
+            "sprites": [
+                "SPR_Zero_ZSaber_01_8",
+                "SPR_Zero_ZSaber_01_9",
+                "SPR_Zero_ZSaber_01_10",
+                "SPR_Zero_ZSaber_01_11",
+                "SPR_Zero_ZSaber_01_12",
+                "SPR_Zero_ZSaber_01_13",
+                "SPR_Zero_ZSaber_01_14",
+                "SPR_Zero_ZSaber_01_15",
+                "SPR_Zero_ZSaber_01_16"
+            ],
+            "fps": 24.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_ZSaberSlash3",
+            "sheet": "Assets/Art/Sprites/Zero/ZSaber/SPR_Zero_ZSaber_01.png",
+            "sprites": [
+                "SPR_Zero_ZSaber_01_17",
+                "SPR_Zero_ZSaber_01_18",
+                "SPR_Zero_ZSaber_01_19",
+                "SPR_Zero_ZSaber_01_20",
+                "SPR_Zero_ZSaber_01_21",
+                "SPR_Zero_ZSaber_01_22",
+                "SPR_Zero_ZSaber_01_23",
+                "SPR_Zero_ZSaber_01_24",
+                "SPR_Zero_ZSaber_01_25",
+                "SPR_Zero_ZSaber_01_26",
+                "SPR_Zero_ZSaber_01_27"
+            ],
+            "fps": 24.0,
+            "loop": false,
+            "loopStart": 0
+        },
+        {
+            "name": "SO_Anim_Zero_ZSaberWallSlash",
+            "sheet": "Assets/Art/Sprites/Zero/ZSaber/SPR_Zero_ZSaber_01.png",
+            "sprites": [
+                "SPR_Zero_ZSaber_01_46",
+                "SPR_Zero_ZSaber_01_47",
+                "SPR_Zero_ZSaber_01_48",
+                "SPR_Zero_ZSaber_01_49",
+                "SPR_Zero_ZSaber_01_50",
+                "SPR_Zero_ZSaber_01_51",
+                "SPR_Zero_ZSaber_01_52",
+                "SPR_Zero_ZSaber_01_53"
+            ],
+            "fps": 20.0,
+            "loop": false,
+            "loopStart": 0
+        }
+    ],
+    "attacks": [
+        {
+            "name": "SO_AttackData_ZSaberAirSlash",
+            "clip": "SO_Anim_Zero_ZSaberAirSlash",
+            "damage": 2,
+            "area": {
+                "serializedVersion": "2",
+                "x": -0.20000000298023225,
+                "y": 0.0,
+                "width": 3.200000047683716,
+                "height": 2.799999952316284
+            },
+            "activeFrom": 1,
+            "activeTo": 4,
+            "chainFrame": 8
+        },
+        {
+            "name": "SO_AttackData_ZSaberCharged",
+            "clip": "SO_Anim_Zero_ZSaberCharged",
+            "damage": 2,
+            "area": {
+                "serializedVersion": "2",
+                "x": -0.20000000298023225,
+                "y": 0.0,
+                "width": 3.200000047683716,
+                "height": 2.799999952316284
+            },
+            "activeFrom": -1,
+            "activeTo": -1,
+            "chainFrame": 4
+        },
+        {
+            "name": "SO_AttackData_ZSaberChargedAir",
+            "clip": "SO_Anim_Zero_ZSaberChargedAir",
+            "damage": 2,
+            "area": {
+                "serializedVersion": "2",
+                "x": -0.20000000298023225,
+                "y": 0.0,
+                "width": 3.200000047683716,
+                "height": 2.799999952316284
+            },
+            "activeFrom": -1,
+            "activeTo": -1,
+            "chainFrame": 4
+        },
+        {
+            "name": "SO_AttackData_ZSaberChargedCrouch",
+            "clip": "SO_Anim_Zero_ZSaberChargedCrouch",
+            "damage": 2,
+            "area": {
+                "serializedVersion": "2",
+                "x": -0.20000000298023225,
+                "y": 0.0,
+                "width": 3.200000047683716,
+                "height": 2.799999952316284
+            },
+            "activeFrom": -1,
+            "activeTo": -1,
+            "chainFrame": 4
+        },
+        {
+            "name": "SO_AttackData_ZSaberChargedLadder",
+            "clip": "SO_Anim_Zero_ZSaberChargedLadder",
+            "damage": 2,
+            "area": {
+                "serializedVersion": "2",
+                "x": -0.20000000298023225,
+                "y": 0.0,
+                "width": 3.200000047683716,
+                "height": 2.799999952316284
+            },
+            "activeFrom": -1,
+            "activeTo": -1,
+            "chainFrame": 4
+        },
+        {
+            "name": "SO_AttackData_ZSaberChargedWall",
+            "clip": "SO_Anim_Zero_ZSaberChargedWall",
+            "damage": 2,
+            "area": {
+                "serializedVersion": "2",
+                "x": -0.20000000298023225,
+                "y": 0.0,
+                "width": 3.200000047683716,
+                "height": 2.799999952316284
+            },
+            "activeFrom": -1,
+            "activeTo": -1,
+            "chainFrame": 4
+        },
+        {
+            "name": "SO_AttackData_ZSaberCrouchSlash",
+            "clip": "SO_Anim_Zero_ZSaberCrouchSlash",
+            "damage": 2,
+            "area": {
+                "serializedVersion": "2",
+                "x": -0.20000000298023225,
+                "y": 0.0,
+                "width": 3.200000047683716,
+                "height": 2.799999952316284
+            },
+            "activeFrom": -1,
+            "activeTo": -1,
+            "chainFrame": 4
+        },
+        {
+            "name": "SO_AttackData_ZSaberDashSlash",
+            "clip": "SO_Anim_Zero_ZSaberDashSlash",
+            "damage": 2,
+            "area": {
+                "serializedVersion": "2",
+                "x": -0.20000000298023225,
+                "y": 0.0,
+                "width": 3.200000047683716,
+                "height": 2.799999952316284
+            },
+            "activeFrom": -1,
+            "activeTo": -1,
+            "chainFrame": 4
+        },
+        {
+            "name": "SO_AttackData_ZSaberLadderSlash",
+            "clip": "SO_Anim_Zero_ZSaberLadderSlash",
+            "damage": 2,
+            "area": {
+                "serializedVersion": "2",
+                "x": -0.20000000298023225,
+                "y": 0.0,
+                "width": 3.200000047683716,
+                "height": 2.799999952316284
+            },
+            "activeFrom": -1,
+            "activeTo": -1,
+            "chainFrame": 4
+        },
+        {
+            "name": "SO_AttackData_ZSaberRunSlash",
+            "clip": "SO_Anim_Zero_ZSaberRunSlash",
+            "damage": 2,
+            "area": {
+                "serializedVersion": "2",
+                "x": -0.20000000298023225,
+                "y": 0.0,
+                "width": 3.200000047683716,
+                "height": 2.799999952316284
+            },
+            "activeFrom": -1,
+            "activeTo": -1,
+            "chainFrame": 4
+        },
+        {
+            "name": "SO_AttackData_ZSaberSlash1",
+            "clip": "SO_Anim_Zero_ZSaberSlash1",
+            "damage": 2,
+            "area": {
+                "serializedVersion": "2",
+                "x": -0.20000000298023225,
+                "y": 0.0,
+                "width": 3.200000047683716,
+                "height": 2.799999952316284
+            },
+            "activeFrom": 1,
+            "activeTo": 3,
+            "chainFrame": 4
+        },
+        {
+            "name": "SO_AttackData_ZSaberSlash2",
+            "clip": "SO_Anim_Zero_ZSaberSlash2",
+            "damage": 2,
+            "area": {
+                "serializedVersion": "2",
+                "x": -0.20000000298023225,
+                "y": 0.0,
+                "width": 3.200000047683716,
+                "height": 2.799999952316284
+            },
+            "activeFrom": 0,
+            "activeTo": 3,
+            "chainFrame": 5
+        },
+        {
+            "name": "SO_AttackData_ZSaberSlash3",
+            "clip": "SO_Anim_Zero_ZSaberSlash3",
+            "damage": 4,
+            "area": {
+                "serializedVersion": "2",
+                "x": -0.20000000298023225,
+                "y": 0.0,
+                "width": 3.200000047683716,
+                "height": 2.799999952316284
+            },
+            "activeFrom": 3,
+            "activeTo": 6,
+            "chainFrame": 10
+        },
+        {
+            "name": "SO_AttackData_ZSaberWallSlash",
+            "clip": "SO_Anim_Zero_ZSaberWallSlash",
+            "damage": 2,
+            "area": {
+                "serializedVersion": "2",
+                "x": -0.20000000298023225,
+                "y": 0.0,
+                "width": 3.200000047683716,
+                "height": 2.799999952316284
+            },
+            "activeFrom": -1,
+            "activeTo": -1,
+            "chainFrame": 4
+        }
+    ]
+}

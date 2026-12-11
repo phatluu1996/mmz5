@@ -240,7 +240,8 @@ Sprites exist for a life gauge, weapon icons and a pause menu. Layout is **Open*
 | Data | ScriptableObjects for tuning, animations and attacks |
 | Background | `ParallaxGrid` layers that follow the view by their depth and drift by themselves, with `GridPulses` running along the lines (D-027). In the test room only, for now |
 | Weapons | `PlayerWeapons` lays weapon animations over the state's own, picked by posture; `GroundSlashState` for swings that take control |
-| Tests | 98 edit mode tests |
+| Tools | `MMZ5/Animation Viewer` plays and edits sprite clips in the editor, without Play mode (D-031); `ContentBuilder` builds the content assets; animations and attacks follow `content.json`, which is rewritten whenever one is saved (D-032) |
+| Tests | 111 edit mode tests |
 
 ---
 
